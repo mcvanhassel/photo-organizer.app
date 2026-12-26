@@ -1,141 +1,42 @@
-# Site Settings
-title: Photo Organizer - FlipFocus
-description: Organize photos and videos from any source — iPhone, DSLR, or Google Photos Takeout — into a clean folder structure. Custom templates, duplicate detection, and EXIF-based sorting. Privacy-first, 100% offline.
+title: FlipFocus Photo Organizer
 author: Maurits van Hassel
-
-# URL Settings
-url: "https://organizer.flipfocus.nl"
+url: https://organizer.flipfocus.nl
 baseurl: ""
-
-# Build Settings
+lang: en
+languages:
+  en: English
+  nl: Nederlands
+  de: Deutsch
+  fr: Français
+  es: Español
+  it: Italiano
+guide_paths:
+  archive: organize-20-years-of-photos
+  takeout: google-takeout-external-drive
+  icloud: combine-icloud-and-google-photos
+  duplicates: find-exact-duplicates
+  cameras: iphone-and-dslr
+  lightroom: lightroom-classic
+product:
+  version: "2.0.0"
+  lite: https://apps.apple.com/app/id6744653030
+  full: https://apps.apple.com/app/id6743702259
+  windows: https://apps.microsoft.com/detail/9N0T4WCLMJ63
+analytics_id: G-4E22ELCWM8
 markdown: kramdown
-highlighter: rouge
-
-# SEO Plugins
 plugins:
   - jekyll-sitemap
-  - jekyll-feed
-  - jekyll-seo-tag
-
-# PWA/Manifest Settings
-pwa:
-  name: "Photo Organizer"
-  short_name: "Photo Organizer"
-  theme_color: "#2563eb" # blue-600
-  background_color: "#ffffff"
-  display: "standalone"
-  start_url: "/"
-  icons:
-    - src: "/assets/favicon/favicon195.png"
-      sizes: "195x195"
-      type: "image/png"
-    - src: "/assets/favicon/app.ico"
-      sizes: "256x256"
-      type: "image/ico"
-
-# SEO Settings
-lang: en
-keywords: photo organizer, media management, image organization, EXIF data, automatic sorting, duplicate detection, Google Photos Takeout, custom folder templates, Mac, Windows, desktop app, privacy-first, offline photo tool, photo sorting, picture organizer
-
-# Social Media and Business Info
-social:
-  github: "mcvanhassel"
-  twitter: "mcvanhassel"
-
-products:
-  all:
-    name: "All Products"
-    url: "https://www.flipfocus.nl/products/"
-  photo_organizer:
-    name: "FlipFocus Photo Organizer"
-    url: "https://organizer.flipfocus.nl"
-  duplicates_scanner:
-    name: "FlipFocus Duplicates Scanner"
-    url: "https://duplicates.flipfocus.nl"
-
-# Product Information
-product:
-  name: "FlipFocus Photo Organizer"
-  tagline: "Intelligent Photo & Video Organization"
-  price: "19.99"
-  currency: "EUR"
-  version: "1.5.0"
-  platforms: ["macOS", "Windows"]
-  category: "Productivity"
-  app_store_url: "https://apps.apple.com/us/app/flipfocus-photo-organizer/id6743702259"
-  microsoft_store_url: "https://apps.microsoft.com/detail/9N0T4WCLMJ63"
-
-# Company Information
-company:
-  name: "FlipFocus"
-  founder: "Maurits van Hassel"
-  website: "https://www.flipfocus.nl"
-  support_email: "info@mcvanhassel.com"
-
-# Key Features
-features:
-  - title: "Smart EXIF Sorting"
-    description: "Automatically organize photos by date and device using embedded metadata"
-    icon: "calendar"
-  - title: "Duplicate Detection"
-    description: "Find and remove duplicate photos using content-based matching"
-    icon: "duplicate"
-  - title: "Custom Folder Templates"
-    description: "Build your own folder structure with variable pills like {year}, {month}, {device}, and {sourceFolder}"
-    icon: "folder"
-  - title: "Google Photos Takeout"
-    description: "Organize exports from Google Photos with capture date and device read from sidecar files automatically"
-    icon: "cloud"
-  - title: "Privacy-First"
-    description: "100% offline — your photos never leave your device"
-    icon: "shield"
-  - title: "Cross-Platform"
-    description: "Available for both Mac and Windows"
-    icon: "desktop"
-
-# Screenshots Gallery
-screenshots:
-  - src: "/assets/images/7.png"
-    title: "Target Folder Selection"
-    description: "Choose where to move the photos"
-  - src: "/assets/images/6.png"
-    title: "Source Folder Selection"
-    description: "Choose the folders with photos to organize"
-  - src: "/assets/images/1.png"
-    title: "Preview Results"
-    description: "Review the organization structure before applying changes"
-  - src: "/assets/images/2.png"
-    title: "Filter by Issue"
-    description: "Filter by issue to find duplicates, missing metadata, or other issues"
-  - src: "/assets/images/3.png"
-    title: "Start Processing"
-    description: "Start the organization process"
-  - src: "/assets/images/4.png"
-    title: "Processing Overview"
-    description: "Monitor progress as your photos are being organized"
-  - src: "/assets/images/5.png"
-    title: "Processing Summary"
-    description: "View the results of the organization process"
-  - src: "/assets/images/10.png"
-    title: "Dark Mode"
-    description: "The app is available in light and dark mode"
-  - src: "/assets/images/9.png"
-    title: "Preview in Dark Mode"
-    description: "Preview the organization in dark mode"
-
-# Exclude files from processing
 exclude:
   - node_modules
   - package.json
   - package-lock.json
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
   - tailwind.config.js
   - README.md
   - Gemfile
   - Gemfile.lock
   - vendor
-
-# Include files
-include:
-  - _redirects
-  - robots.txt
-  - sitemap.xml
+  - scripts
+  - screenshot-templates
+  - assets/css/main.css

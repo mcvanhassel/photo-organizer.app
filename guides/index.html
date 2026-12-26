@@ -1,0 +1,12 @@
+---
+layout: default
+lang: en
+key: guides
+permalink: /guides/
+---
+{% assign ui = site.data.ui[page.lang] %}
+<section class="wrap section reading directory">
+  <h1>{{ ui.guideTitle }}</h1>
+  <p class="lead">{{ ui.guideIntro }}</p>
+  {% include cards.html count=6 %}
+</section>

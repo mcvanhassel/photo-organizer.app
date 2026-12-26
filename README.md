@@ -78,6 +78,14 @@ The website is optimized for the following primary keywords:
 
 ## 🏗️ Development
 
+The Mac site is a static Jekyll build, including the English root, `/nl/`, `/de/`, `/fr/`, `/es/` and `/it/`. Use Ruby 3.3 and Node 22 as in the Pages workflow. Install Ruby dependencies with `bundle install` first. Use the full Jekyll build, not `--safe`: `_plugins/localized_pages.rb` generates the locale and article routes.
+
+- `_data/ui/` holds site copy. `_data/support.json` and `_data/legal/` supply localized support and policy texts. Preserve the original English legal wording when updating translations.
+- `guide_paths` in `_config.yml` maps stable URLs to `_data/guides/<key>.json`. Each guide needs a title, description and Markdown body in all six languages. Use the fictional Alex/Lake Como collection only, never customer or developer data.
+- `assets/media/` is tracked. `node scripts/prepare-media.mjs` is only for refreshing the assets from the sibling desktop project's synthetic screenshots, captions and two rendered previews. Requires cwebp and FFmpeg.
+- Run `node scripts/check-site.mjs` after the production build to check routes, local links, alternate languages, forms and media. Update expected page counts when adding guides.
+- A push to `main` deploys the built site via GitHub Pages. Check the live homepage, `/nl/guides/` and `/sitemap.xml` after deployment. Website analytics loads only on consent in production.
+
 ### Setup
 ```bash
 # Install dependencies
@@ -95,8 +103,9 @@ pnpm run watch
 # Serve locally
 bundle exec jekyll serve
 
-# Build for production
-bundle exec jekyll build
+# Build for production and validate all locales
+JEKYLL_ENV=production bundle exec jekyll build
+node scripts/check-site.mjs
 ```
 
 ## 📈 Analytics & Monitoring

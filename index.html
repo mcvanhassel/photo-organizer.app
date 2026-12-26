@@ -1,906 +1,131 @@
 ---
 layout: default
-title: Photo Organizer - Organize Photos from Any Source
-description: Organize photos and videos from any source — iPhone, DSLR, or Google Photos Takeout — into a clean folder structure. Custom templates, duplicate detection, and EXIF-based sorting. Privacy-first, 100% offline.
+lang: en
+key: home
+permalink: /
 ---
+{% assign ui = site.data.ui[page.lang] %}
+{% assign media = '/assets/media/' | append: page.lang | append: '/' %}
+<section class="hero">
+  <div class="hero-copy wrap">
+    <h1>{{ ui.hero }} <em>{{ ui.accent }}</em></h1>
+    <p>{{ ui.intro }}</p>
+    <div class="buttons">
+      <a class="button" href="{{ site.product.lite }}">{% include icon.html name="apple" %} {{ ui.lite }}</a>
+      <a class="button secondary" href="/assets/media/preview.mp4" data-film="preview">{% include icon.html name="play" %} {{ ui.demo }} <small>0:30</small></a>
+    </div>
+    <div class="facts"><span>{{ ui.compatibility }}</span><span>{% include icon.html name="shield" %} {{ ui.offline }}</span></div>
+  </div>
+  <a class="window hero-window" href="{{ media }}organized.webp" data-zoom aria-label="{{ ui.enlarge }}: {{ ui.screens.organized }}">
+    <img src="{{ media }}organized.webp" srcset="{{ media }}organized-small.webp 960w, {{ media }}organized.webp 2048w" sizes="(max-width: 720px) 94vw, min(76vw, 1060px)" fetchpriority="high" width="2048" height="1152" alt="{{ ui.screens.organized }}">
+    <span>{% include icon.html name="zoom" %}</span>
+  </a>
+</section>
 
-<!-- Hero Section -->
-<section class="hero-section section-padding">
-  <div class="max-w-7xl mx-auto container-padding">
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-      <!-- Left Column - Content -->
+<section class="wrap section example" id="features">
+  <div>
+    <p class="eyebrow">{{ ui.features }}</p>
+    <h2>{{ ui.example }}</h2>
+    <p class="lead">{{ ui.exampleText }}</p>
+    <a class="link" href="{{ page.prefix }}/guides/{{ site.guide_paths.cameras }}/">{{ ui.guideLabels.cameras }} {% include icon.html name="arrow" %}</a>
+  </div>
+  <figure class="finder">
+    <div class="paths">
       <div>
-        <h1 class="text-4xl font-bold text-gray-900 mb-6">
-          Smart <span class="text-gradient">Photo Organization</span>
-        </h1>
-        <p class="text-xl text-gray-600 mb-8">
-          Transform your photo chaos into organized perfection. Automatically
-          sort thousands of photos and videos by date and device, all while
-          keeping your data completely private.
-        </p>
+        <strong>{{ ui.before }}</strong>
+        <ul>
+          <li><span>iPhone / </span>Como.jpg</li>
+          <li><span>DCIM / </span>IMG_4315.jpg</li>
+          <li><span>Takeout / </span>Ferry.mov</li>
+        </ul>
+      </div>
+      {% include icon.html name="arrow" %}
+      <div>
+        <strong>{{ ui.after }}</strong>
+        <b>{% include icon.html name="archive" %} 2025 / 06-June</b>
+        <ul><li>Como.jpg</li><li>IMG_4315.jpg</li><li>Ferry.mov</li></ul>
+      </div>
+    </div>
+    <figcaption>{{ ui.exampleNote }}</figcaption>
+  </figure>
+</section>
 
-        <!-- Key Benefits -->
-        <div class="grid grid-cols-2 gap-4 mb-8">
-          <div class="flex items-center space-x-2">
-            <svg
-              class="w-5 h-5 text-green-600"
-              fill="currentColor"
-              viewBox="0 0 20 20"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
-                clip-rule="evenodd"
-              />
-            </svg>
-            <span class="text-sm font-medium text-gray-700">100% Offline</span>
-          </div>
-          <div class="flex items-center space-x-2">
-            <svg
-              class="w-5 h-5 text-blue-600"
-              fill="currentColor"
-              viewBox="0 0 20 20"
-            >
-              <path
-                fill-rule="evenodd"
-                d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z"
-                clip-rule="evenodd"
-              />
-            </svg>
-            <span class="text-sm font-medium text-gray-700">Privacy-First</span>
-          </div>
-          <div class="flex items-center space-x-2">
-            <svg
-              class="w-5 h-5 text-purple-600"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M7 4V2a1 1 0 011-1h8a1 1 0 011 1v2M7 4h10M7 4l-2 14h14L17 4M9 9v6M15 9v6"
-              />
-            </svg>
-            <span class="text-sm font-medium text-gray-700"
-              >Smart EXIF Sorting</span
-            >
-          </div>
-          <div class="flex items-center space-x-2">
-            <svg
-              class="w-5 h-5 text-orange-600"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"
-              />
-            </svg>
-            <span class="text-sm font-medium text-gray-700"
-              >Duplicate Detection</span
-            >
-          </div>
-        </div>
-
-        <!-- Pricing and CTA -->
-        <div class="flex items-center space-x-4 mb-8">
-          <div class="text-3xl font-bold text-flipfocus-600">
-            €{{ site.product.price }}
-          </div>
-          <div class="text-gray-500">One-time purchase</div>
-        </div>
-
-        <div class="flex flex-col sm:flex-row gap-4">
-          <a href="{{ site.product.app_store_url }}" class="btn-primary">
-            Download for Mac
+<section class="tour section">
+  <div class="wrap">
+    <p class="eyebrow">{{ ui.tour }}</p>
+    <h2>{{ ui.tourTitle }}</h2>
+    <div class="walkthrough">
+      <div class="steps">
+        {% for step in ui.steps %}
+        <details name="step" data-shot="{{ step[0] }}"{% if forloop.first %} open{% endif %}>
+          <summary>{{ step[1][0] }} {% include icon.html name="down" %}</summary>
+          <p>{{ step[1][1] }}</p>
+        </details>
+        {% endfor %}
+        <a class="link" href="/assets/media/preview-conflicts.mp4" data-film="preview-conflicts">{% include icon.html name="play" %} {{ ui.demo2 }}</a>
+      </div>
+      <div class="shots">
+        {% for step in ui.steps %}
+          {% assign id = step[0] %}
+          {% assign label = ui.screens[id] %}
+          <a class="window" href="{{ media }}{{ step[0] }}.webp" data-image="{{ step[0] }}" data-zoom aria-label="{{ ui.enlarge }}: {{ label | escape }}"{% unless forloop.first %} hidden{% endunless %}>
+            <img loading="lazy" src="{{ media }}{{ step[0] }}.webp" width="1808" height="1017" alt="{{ label | escape }}">
+            <span>{% include icon.html name="zoom" %}</span>
           </a>
-          <a href="{{ site.product.microsoft_store_url }}" class="btn-outline">
-            Download for Windows
-          </a>
-        </div>
-      </div>
-
-      <!-- Right Column - App Screenshot -->
-      <div class="relative">
-        <div
-          class="relative z-10 cursor-pointer"
-          onclick="openImageModal('{{ site.screenshots[2].src }}', '{{ site.screenshots[2].title }}', '{{ site.screenshots[2].description }}')"
-        >
-          <img
-            src="{{ site.screenshots[2].src }}"
-            alt="{{ site.screenshots[2].title }} - {{ site.screenshots[2].description }}"
-            class="rounded-2xl shadow-2xl"
-          />
-        </div>
-        <!-- Background decoration -->
-        <div
-          class="absolute inset-0 bg-gradient-to-br from-flipfocus-100 to-blue-100 rounded-2xl transform rotate-3 scale-105 -z-10"
-        ></div>
+        {% endfor %}
       </div>
     </div>
   </div>
 </section>
 
-<!-- Features Section -->
-<section class="section-padding bg-white">
-  <div class="max-w-7xl mx-auto container-padding">
-    <div class="text-center mb-16">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-        Powerful Features for Perfect Organization
-      </h2>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-        Effortlessly organize your photos and videos with fast, automated
-        sorting. Save hours of manual work and keep your memories perfectly
-        structured.
-      </p>
-    </div>
+<section class="wrap section editions" id="editions">
+  <p class="eyebrow">{{ ui.editions }}</p>
+  <h2>{{ ui.pricing }}</h2>
+  <div class="plans">
+    {% assign editions = 'lite,full' | split: ',' %}
+    {% for edition in editions %}
+      {% assign featureKey = edition | append: 'Features' %}
+      <article>
+        <h3>Photo Organizer{% if edition == 'lite' %} Lite{% endif %}</h3>
+        <p>{% if edition == 'lite' %}{{ ui.free }}{% else %}{% case page.lang %}{% when 'en' %}€19.99{% when 'nl' %}€ 19,99{% else %}19,99 €{% endcase %} <small>{{ ui.once }}</small>{% endif %}</p>
+        <ul>
+          {% for feature in ui[featureKey] %}<li>{% include icon.html name="check" %} {{ feature }}</li>{% endfor %}
+        </ul>
+        <a class="button{% if edition == 'lite' %} secondary{% endif %}" href="{{ site.product[edition] }}">{% include icon.html name="apple" %} {{ ui[edition] }}</a>
+      </article>
+    {% endfor %}
+  </div>
+  <p class="fine">{{ ui.region }}</p>
+  <p class="fine">{{ ui.windows }} <a href="{{ site.product.windows }}">Microsoft Store ↗</a></p>
+</section>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {% for feature in site.features %}
-      <div class="card text-center">
-        <div class="feature-icon mx-auto">
-          {% if feature.icon == 'calendar' %}
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
-            />
-          </svg>
-          {% elsif feature.icon == 'duplicate' %}
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"
-            />
-          </svg>
-          {% elsif feature.icon == 'folder' %}
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"
-            />
-          </svg>
-          {% elsif feature.icon == 'lightning' %}
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M13 10V3L4 14h7v7l9-11h-7z"
-            />
-          </svg>
-          {% elsif feature.icon == 'shield' %}
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
-            />
-          </svg>
-          {% elsif feature.icon == 'desktop' %}
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-            />
-          </svg>
-          {% elsif feature.icon == 'cloud' %}
-          <svg
-            class="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"
-            />
-          </svg>
-          {% endif %}
-        </div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-2">
-          {{ feature.title }}
-        </h3>
-        <p class="text-gray-600">{{ feature.description }}</p>
-      </div>
+<section class="wrap section reading">
+  <h2>{{ ui.guideTitle }}</h2>
+  <p class="lead">{{ ui.guideIntro }}</p>
+  {% include cards.html count=3 %}
+  <a class="link" href="{{ page.prefix }}/guides/">{{ ui.allGuides }} {% include icon.html name="arrow" %}</a>
+</section>
+<section class="wrap section faq" id="faq">
+  <h2>{{ ui.faq }}</h2>
+  {% for pair in ui.questions %}
+    <details><summary>{{ pair[0] }} {% include icon.html name="down" %}</summary><p>{{ pair[1] }}</p></details>
+  {% endfor %}
+</section>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="viewer-bar">
+    <strong id="viewer-title"></strong>
+    <button aria-label="{{ ui.close }}" autofocus>{% include icon.html name="close" %}</button>
+  </div>
+  <div class="viewer-content"></div>
+  <p>{{ ui.videoNote }}</p>
+</dialog>
+{% assign films = 'preview,preview-conflicts' | split: ',' %}
+{% for film in films %}
+  <template id="{{ film }}">
+    <video controls playsinline preload="none" src="/assets/media/{{ film }}.mp4">
+      {% for locale in site.languages %}
+        <track kind="captions" label="{{ locale[1] }}" srclang="{{ locale[0] }}" src="/assets/media/{{ locale[0] }}/{{ film }}.vtt"{% if page.lang == locale[0] and page.lang != 'en' %} default{% endif %}>
       {% endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- How It Works Section -->
-<section class="section-padding gradient-bg">
-  <div class="max-w-7xl mx-auto container-padding">
-    <div class="text-center mb-16">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-        How It Works
-      </h2>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-        Get organized in three simple steps. No technical expertise required.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div class="text-center">
-        <div
-          class="w-16 h-16 bg-flipfocus-600 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4"
-        >
-          1
-        </div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-2">
-          Select Your Photos
-        </h3>
-        <p class="text-gray-600">
-          Choose the folders containing your photos and videos. The app will
-          scan and analyze all your media files.
-        </p>
-      </div>
-
-      <div class="text-center">
-        <div
-          class="w-16 h-16 bg-flipfocus-600 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4"
-        >
-          2
-        </div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-2">
-          Configure Organization
-        </h3>
-        <p class="text-gray-600">
-          Set your preferred folder structure and naming conventions. The app
-          uses EXIF data for intelligent sorting.
-        </p>
-      </div>
-
-      <div class="text-center">
-        <div
-          class="w-16 h-16 bg-flipfocus-600 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-4"
-        >
-          3
-        </div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-2">
-          Organize & Enjoy
-        </h3>
-        <p class="text-gray-600">
-          Let the app organize your photos automatically. Find duplicates, sort
-          by date, and create perfect folder structures.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Screenshots Gallery -->
-<section class="section-padding bg-white">
-  <div class="max-w-7xl mx-auto container-padding">
-    <div class="text-center mb-16">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-        See It in Action
-      </h2>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-        Take a look at the intuitive interface designed to make photo
-        organization effortless. Click any image to view it larger.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {% for screenshot in site.screenshots %}
-      <div
-        class="relative group cursor-pointer"
-        onclick="openImageModal('{{ screenshot.src }}', '{{ screenshot.title }}', '{{ screenshot.description }}')"
-      >
-        <div
-          class="overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-105"
-        >
-          <img
-            src="{{ screenshot.src }}"
-            alt="{{ screenshot.title }} - {{ screenshot.description }}"
-            class="w-full h-48 object-cover transition-transform duration-300"
-            loading="lazy"
-          />
-          <div
-            class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          ></div>
-
-          <!-- Overlay Content -->
-          <div
-            class="absolute bottom-0 left-0 right-0 p-4 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300"
-          >
-            <h3 class="font-semibold text-sm mb-1">{{ screenshot.title }}</h3>
-            <p class="text-xs opacity-90">{{ screenshot.description }}</p>
-          </div>
-
-          <!-- Zoom Icon -->
-          <div
-            class="absolute top-3 right-3 w-8 h-8 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          >
-            <svg
-              class="w-4 h-4 text-white"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"
-              />
-            </svg>
-          </div>
-        </div>
-      </div>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<!-- Image Modal -->
-<div
-  id="imageModal"
-  class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm"
->
-  <div class="flex items-center justify-center min-h-screen p-4">
-    <div class="relative max-w-6xl max-h-[90vh] w-full">
-      <!-- Close Button -->
-      <button
-        onclick="closeImageModal()"
-        class="absolute -top-12 right-0 text-white hover:text-gray-300 transition-colors duration-200 z-10"
-        aria-label="Close modal"
-      >
-        <svg
-          class="w-8 h-8"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            d="M6 18L18 6M6 6l12 12"
-          />
-        </svg>
-      </button>
-
-      <!-- Image Container -->
-      <div class="bg-white rounded-lg overflow-hidden shadow-2xl">
-        <img
-          id="modalImage"
-          src=""
-          alt=""
-          class="w-full h-auto max-h-[70vh] object-contain"
-        />
-
-        <!-- Image Info -->
-        <div class="p-6 bg-white">
-          <h3
-            id="modalTitle"
-            class="text-xl font-semibold text-gray-900 mb-2"
-          ></h3>
-          <p id="modalDescription" class="text-gray-600"></p>
-        </div>
-      </div>
-
-      <!-- Navigation Arrows -->
-      <button
-        onclick="previousImage()"
-        class="absolute left-4 top-1/2 transform -translate-y-1/2 text-white hover:text-gray-300 transition-colors duration-200 bg-black/30 backdrop-blur-sm rounded-full p-2"
-        aria-label="Previous image"
-      >
-        <svg
-          class="w-6 h-6"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            d="M15 19l-7-7 7-7"
-          />
-        </svg>
-      </button>
-
-      <button
-        onclick="nextImage()"
-        class="absolute right-4 top-1/2 transform -translate-y-1/2 text-white hover:text-gray-300 transition-colors duration-200 bg-black/30 backdrop-blur-sm rounded-full p-2"
-        aria-label="Next image"
-      >
-        <svg
-          class="w-6 h-6"
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            stroke-width="2"
-            d="M9 5l7 7-7 7"
-          />
-        </svg>
-      </button>
-    </div>
-  </div>
-</div>
-
-<!-- Testimonials or Social Proof -->
-<section class="section-padding gradient-bg">
-  <div class="max-w-7xl mx-auto container-padding">
-    <div class="text-center mb-16">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-        Trusted by Photographers & Families
-      </h2>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-        Join users who've transformed their photo chaos into organized
-        perfection.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div class="card text-center">
-        <div class="text-4xl text-flipfocus-600 mb-4">📸</div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-2">
-          Professional Photographers
-        </h3>
-        <p class="text-gray-600">
-          "Efficient tool for managing client photo shoots. The EXIF sorting
-          saves me a lot of manual work."
-        </p>
-      </div>
-
-      <div class="card text-center">
-        <div class="text-4xl text-flipfocus-600 mb-4">👨‍👩‍👧‍👦</div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-2">Families</h3>
-        <p class="text-gray-600">
-          "Finally organized 15 years of family photos. The duplicate detection
-          found hundreds of duplicates!"
-        </p>
-      </div>
-
-      <div class="card text-center">
-        <div class="text-4xl text-flipfocus-600 mb-4">🎨</div>
-        <h3 class="text-xl font-semibold text-gray-900 mb-2">
-          Creative Professionals
-        </h3>
-        <p class="text-gray-600">
-          "Privacy-first approach is perfect for client work. Everything stays
-          on my machine, completely secure."
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ Section -->
-<section class="section-padding bg-white">
-  <div class="max-w-4xl mx-auto container-padding">
-    <div class="text-center mb-16">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-        Frequently Asked Questions
-      </h2>
-      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
-        Everything you need to know about Photo Organizer. Can't find the answer
-        you're looking for?
-        <a
-          href="/contact.html"
-          class="text-flipfocus-600 hover:text-flipfocus-700 underline"
-          >Contact our support team</a
-        >.
-      </p>
-    </div>
-
-    <div class="space-y-6">
-      <!-- FAQ Item 1 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >How does Photo Organizer protect my privacy?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            Photo Organizer operates 100% offline. All file processing happens
-            locally on your device, and your photos never leave your computer.
-            We don't collect any personal data, usage analytics, or require
-            internet connectivity. Your privacy is completely protected.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 2 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >What file formats are supported?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            Photo Organizer supports all major photo formats including JPEG,
-            PNG, HEIC, TIFF, and RAW files from all major camera manufacturers.
-            For videos, it supports MP4, MOV, AVI, and other common formats. The
-            app reads EXIF metadata to intelligently organize your files.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 3 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >Can I undo organization changes?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            Photo Organizer offers both copy and move modes. We recommend using
-            copy mode first to test the organization structure before committing
-            to moving files. There's also a preview section that allows you to
-            see the results before processing.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 4 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >How does duplicate detection work?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            The app uses advanced hash algorithms to identify duplicate files by
-            analyzing their content, not just filenames. It can find duplicates
-            even if they have different names, are in different folders, or have
-            slightly different metadata. You can choose to keep, ignore, or
-            rename duplicates based on your preferences.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 5 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >Is there a limit to how many photos I can organize?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            There's no artificial limit imposed by the software. The actual
-            limit depends on your system's available memory and storage space.
-            For optimal performance with large collections, we recommend
-            processing folders with fewer than 5,000 files at once.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 6 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >What are the system requirements?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            <strong>Mac:</strong> macOS 10.15 (Catalina) or later, 4GB RAM
-            minimum (8GB recommended for large collections).<br />
-            <strong>Windows:</strong> Windows 10 or Windows 11, 4GB RAM minimum
-            (8GB recommended for large collections).
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 7 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >Do I get free updates?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            Yes! Your one-time purchase includes all future updates and new
-            features at no additional cost. We will release updates with
-            performance improvements, bug fixes, and new functionality based on
-            user feedback.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 8 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >What organization structure can I use?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            You can choose from preset folder structures (year, year/month, year/month/day, device) or build your own using the custom template builder. The template builder lets you combine variable pills — {year}, {month}, {day}, {device}, {sourceFolder} — with free text in any order. A live preview shows exactly how your files will be organized before you start.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 9 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >What if my photos don't have EXIF data?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            For photos without embedded EXIF (common with screenshots or older scans), the app can fall back to the file creation date, skip the file, or flag it for manual review — your choice. For Google Photos Takeout exports, capture date and device information are read automatically from the JSON sidecar files that Google includes, so most photos are correctly dated even without embedded EXIF.
-          </p>
-        </div>
-      </div>
-
-      <!-- FAQ Item 10 -->
-      <div class="bg-gray-50 rounded-lg overflow-hidden">
-        <button
-          class="faq-question w-full px-6 py-4 text-left flex justify-between items-center hover:bg-gray-100 focus:outline-none focus:bg-gray-100 transition-colors duration-200"
-          onclick="toggleFAQ(this)"
-        >
-          <span class="text-lg font-semibold text-gray-900"
-            >Is there a trial version available?</span
-          >
-          <svg
-            class="faq-icon w-5 h-5 text-gray-500 transform transition-transform duration-200"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-        </button>
-        <div class="faq-answer hidden px-6 pb-4">
-          <p class="text-gray-600 leading-relaxed">
-            You can download a free trial version from the Mac App Store and
-            Microsoft Store. If you're not satisfied with the paid version of
-            the app, you can request a refund within their standard refund
-            windows.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Final CTA Section -->
-<section class="section-padding bg-gray-900 text-white">
-  <div class="max-w-7xl mx-auto container-padding text-center">
-    <h2 class="text-3xl md:text-4xl font-bold mb-4">
-      Ready to Organize Your Photos?
-    </h2>
-    <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
-      Transform your photo chaos into organized perfection. One-time purchase,
-      lifetime updates, complete privacy.
-    </p>
-
-    <div class="flex items-center justify-center space-x-4 mb-8">
-      <div class="text-4xl font-bold text-flipfocus-400">
-        €{{ site.product.price }}
-      </div>
-      <div class="text-gray-300">One-time purchase</div>
-    </div>
-
-    <div class="flex flex-col sm:flex-row gap-4 justify-center">
-      <a href="{{ site.product.app_store_url }}" class="btn-primary">
-        Download for Mac
-      </a>
-      <a href="{{ site.product.microsoft_store_url }}" class="btn-secondary">
-        Download for Windows
-      </a>
-    </div>
-
-    <p class="text-gray-400 mt-8">
-      Also available:
-      <a
-        href="{{ site.products.duplicates_scanner.url }}"
-        class="text-flipfocus-400 hover:text-flipfocus-300"
-        >Duplicates Scanner</a
-      >
-      and more privacy-first utilities
-    </p>
-  </div>
-</section>
+    </video>
+  </template>
+{% endfor %}

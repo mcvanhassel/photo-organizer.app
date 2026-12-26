@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{% assign ui = site.data.ui[page.lang] %}
+{% case page.key %}
+  {% when 'icloud','takeout' %}{% assign shot = 'takeout' %}
+  {% when 'duplicates' %}{% assign shot = 'duplicates' %}
+  {% when 'cameras' %}{% assign shot = 'inspector' %}
+  {% when 'lightroom' %}{% assign shot = 'copied' %}
+  {% else %}{% assign shot = 'organized' %}
+{% endcase %}
+<article class="prose article">
+  <nav><a href="{{ page.prefix }}/guides/">{{ ui.guides }}</a> / {{ ui.guideLabels[page.key] }}</nav>
+  <h1>{{ page.title | escape }}</h1>
+  {{ content }}
+  <figure>
+    <a href="/assets/media/{{ page.lang }}/{{ shot }}.webp" target="_blank" rel="noopener">
+      <img width="1808" height="1017" loading="lazy" src="/assets/media/{{ page.lang }}/{{ shot }}.webp" alt="{{ ui.screens[shot] | escape }}">
+    </a>
+    <figcaption>{{ ui.screens[shot] }}</figcaption>
+  </figure>
+  <a class="link" href="{{ page.prefix }}/#editions">{{ ui.editions }} {% include icon.html name="arrow" %}</a>
+</article>
+<section class="wrap section reading">
+  <h2>{{ ui.related }}</h2>
+  {% include cards.html count=3 %}
+  <a class="link" href="{{ page.prefix }}/guides/">{{ ui.allGuides }} {% include icon.html name="arrow" %}</a>
+</section>

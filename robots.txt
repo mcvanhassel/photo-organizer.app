@@ -1,17 +1,8 @@
-# www.robotstxt.org/
-
+---
+layout: null
+sitemap: false
+---
 User-agent: *
 Allow: /
-Disallow: /assets/css/
-Disallow: /node_modules/
-Disallow: /_site/
 
-# Specific crawlers
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-# Sitemap
 Sitemap: {{ site.url }}/sitemap.xml

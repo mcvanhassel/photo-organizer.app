@@ -1,0 +1,16 @@
+<div class="cards">
+  {% assign shown = 0 %}
+  {% for route in site.guide_paths %}
+    {% assign key = route[0] %}
+    {% if key == page.key %}{% continue %}{% endif %}
+    {% assign article = site.data.guides[key][page.lang] %}
+    <a href="{{ page.prefix }}/guides/{{ route[1] }}/">
+      <div>{% include icon.html name=key %}{{ ui.guideLabels[key] }}</div>
+      <h3>{{ article.title | escape }}</h3>
+      {% if page.key == 'guides' %}<p>{{ article.description | escape }}</p>{% endif %}
+      {% include icon.html name="arrow" %}
+    </a>
+    {% assign shown = shown | plus: 1 %}
+    {% if shown == include.count %}{% break %}{% endif %}
+  {% endfor %}
+</div>

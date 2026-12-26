@@ -1,298 +1,112 @@
 ---
 layout: default
-title: Privacy Policy
-description: Photo Organizer Privacy Policy - Learn about our privacy-first approach. 100% offline operation, no data collection, complete local processing for your photo organization needs.
+lang: en
+key: privacy-policy
 ---
 
-<div class="min-h-screen bg-gradient-to-b from-gray-50 to-white">
-  <div class="container mx-auto px-4 py-16">
-    <div class="max-w-4xl mx-auto">
-      <h1 class="text-4xl font-bold text-gray-900 mb-8">Privacy Policy</h1>
-      <div class="text-sm text-gray-500 mb-12">Last updated: April 2025</div>
+{% assign policy = site.data.legal[page.key][page.lang] %}
+<article class="prose">
+  <h1>{{ policy.title }}</h1>
+  <p>{{ policy.updated }}</p>
+  {% unless page.lang == 'en' %}
+    <p>{{ policy.notice }} <a href="{{ '/privacy-policy.html' | relative_url }}" hreflang="en">{{ policy.original }}</a></p>
+  {% endunless %}
 
-      <div class="prose prose-blue max-w-none">
-        <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-8">
-          <p class="font-semibold text-blue-700 mb-2">Privacy-First Approach</p>
-          <p class="text-gray-600">
-            Photo Organizer is designed with privacy at its core. We don't
-            collect or transmit any of your personal data or files. All
-            operations happen locally on your device.
-          </p>
-        </div>
+  <p><strong>{{ policy.approach }}</strong></p>
+  <p>{{ policy.intro }}</p>
 
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          1. Website Analytics and Cookies
-        </h2>
-        <p class="text-gray-600 mb-4">
-          Our website (organizer.flipfocus.nl) uses cookies to improve your
-          browsing experience and help us understand how visitors interact with
-          our site.
-        </p>
+  <h2>{{ policy.website }}</h2>
+  <p>{{ policy.websiteText }}</p>
+  <h3>{{ policy.cookies }}</h3>
+  <ul>
+    <li><strong>{{ policy.essential }}</strong> {{ policy.essentialText }}</li>
+    <li><strong>{{ policy.analytics }}</strong> {{ policy.analyticsText }}</li>
+  </ul>
+  <h3>{{ policy.google }}</h3>
+  <p>{{ policy.googleIntro }}</p>
+  <ul>
+    {% for item in policy.googleItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <p>{{ policy.googleText }}</p>
+  <h3>{{ policy.preferences }}</h3>
+  <p>{{ policy.preferencesIntro }}</p>
+  <button type="button" class="button" data-cookie-settings>{{ policy.manage }}</button>
+  <p>{{ policy.preferencesText }}</p>
 
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          1.1 Types of Cookies We Use
-        </h3>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>
-            <strong>Essential Cookies:</strong> Required for the website to
-            function properly (always active)
-          </li>
-          <li>
-            <strong>Analytics Cookies:</strong> Help us understand website usage
-            through Google Analytics (optional, requires consent)
-          </li>
-        </ul>
+  <h2>{{ policy.app }}</h2>
+  <h3>{{ policy.keyPoints }}</h3>
+  <ul>
+    {% for item in policy.keyItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
 
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          1.2 Google Analytics
-        </h3>
-        <p class="text-gray-600 mb-4">
-          When you consent to analytics cookies, we use Google Analytics to
-          collect anonymous information about:
-        </p>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>Pages visited and time spent on our website</li>
-          <li>General geographic location (country/region level)</li>
-          <li>Device and browser information</li>
-          <li>How you found our website</li>
-        </ul>
-        <p class="text-gray-600 mb-6">
-          This data is anonymized and aggregated. We configure Google Analytics
-          with IP anonymization and secure cookie settings to protect your
-          privacy.
-        </p>
+  <h2>{{ policy.storage }}</h2>
+  <h3>{{ policy.settings }}</h3>
+  <p>{{ policy.settingsIntro }}</p>
+  <ul>
+    {% for item in policy.settingItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <h3>{{ policy.logs }}</h3>
+  <ul>
+    {% for item in policy.logItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
 
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          1.3 Managing Your Cookie Preferences
-        </h3>
-        <div class="bg-gray-50 p-4 rounded-lg mb-6">
-          <p class="font-semibold mb-3">
-            You can manage your cookie preferences at any time:
-          </p>
-          <button
-            onclick="window.cookieConsent && window.cookieConsent.showPreferences()"
-            class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"
-          >
-            Manage Cookie Preferences
-          </button>
-        </div>
-        <p class="text-gray-600 mb-6">
-          You can also disable analytics cookies by setting your browser to
-          block third-party cookies or by using browser extensions that block
-          tracking.
-        </p>
+  <h2>{{ policy.processing }}</h2>
+  <h3>{{ policy.files }}</h3>
+  <ul>
+    {% for item in policy.fileItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <h3>{{ policy.components }}</h3>
+  <ul>
+    {% for item in policy.componentItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
 
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          2. App Privacy (Photo Organizer Desktop Application)
-        </h2>
+  <h2>{{ policy.rights }}</h2>
+  <p>{{ policy.rightsIntro }}</p>
+  <ul>
+    {% for item in policy.rightItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
 
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          2.1 Key Privacy Points
-        </h3>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>The App operates completely offline</li>
-          <li>No personal data is collected or transmitted</li>
-          <li>All data processing happens locally on your device</li>
-          <li>Your files remain under your control at all times</li>
-          <li>No analytics or tracking is implemented</li>
-        </ul>
+  <h2>{{ policy.security }}</h2>
+  <h3>{{ policy.local }}</h3>
+  <ul>
+    {% for item in policy.localItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <h3>{{ policy.practices }}</h3>
+  <p>{{ policy.recommend }}</p>
+  <ul>
+    {% for item in policy.practiceItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
 
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          3. Local Data Storage
-        </h2>
+  <h2>{{ policy.updates }}</h2>
+  <p>{{ policy.updatesIntro }}</p>
+  <ul>
+    {% for item in policy.updateItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <p>{{ policy.updatesText }}</p>
 
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          3.1 App Settings
-        </h3>
-        <p class="text-gray-600 mb-4">
-          The App stores the following information locally on your device:
-        </p>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>Source folder selections</li>
-          <li>Target folder selection</li>
-          <li>Target folder structure preferences</li>
-          <li>EXIF data handling preferences</li>
-          <li>Display mode settings (light/dark)</li>
-          <li>File operation mode (copy/move)</li>
-          <li>
-            Temporary file hash cache (automatically expires after 7 days)
-          </li>
-        </ul>
+  <h2>{{ policy.contact }}</h2>
+  <p>{{ policy.contactIntro }}</p>
+  <ul>
+    {% for item in policy.contactItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
 
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          3.2 Log Files
-        </h3>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>The App creates local log files for diagnostic purposes</li>
-          <li>These logs are stored only on your device</li>
-          <li>
-            Log files contain technical information about app operations and any
-            errors
-          </li>
-          <li>Log files are never transmitted to us or any third parties</li>
-          <li>
-            You can delete these logs at any time through your system's file
-            management
-          </li>
-        </ul>
+  <h2>{{ policy.compliance }}</h2>
+  <h3>{{ policy.gdpr }}</h3>
+  <p>{{ policy.gdprIntro }}</p>
+  <ul>
+    {% for item in policy.gdprItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <h3>{{ policy.stores }}</h3>
+  <p>{{ policy.storesIntro }}</p>
+  <ul>
+    {% for item in policy.storeItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
 
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          4. Data Processing
-        </h2>
-
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          4.1 File Processing
-        </h3>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>All file operations occur locally on your device</li>
-          <li>No files are uploaded or transmitted to external servers</li>
-          <li>File metadata (EXIF data) is processed locally</li>
-          <li>
-            Generated file hashes are cached locally for 7 days to improve
-            performance
-          </li>
-        </ul>
-
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          4.2 Third-Party Components
-        </h3>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>The App uses open-source software components</li>
-          <li>These components operate locally within the App</li>
-          <li>No external API calls are made during operation</li>
-          <li>
-            A list of third-party libraries is available in the App's license
-            section
-          </li>
-        </ul>
-
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          5. Your Data Rights
-        </h2>
-        <p class="text-gray-600 mb-4">
-          While the App doesn't collect personal data, we respect and
-          acknowledge your rights under the GDPR and other privacy regulations:
-        </p>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>
-            Right to Access: All your data is stored locally on your device
-          </li>
-          <li>
-            Right to Erasure: You can delete the App and its data at any time
-          </li>
-          <li>
-            Right to Data Portability: All data remains on your device in
-            standard formats
-          </li>
-          <li>
-            Right to Information: We're transparent about our privacy practices
-          </li>
-        </ul>
-
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          6. Data Security
-        </h2>
-
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          6.1 Local Storage Security
-        </h3>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>All app data is stored in your device's protected app storage</li>
-          <li>
-            Security of stored data depends on your device's security settings
-          </li>
-          <li>
-            We recommend enabling device encryption for additional protection
-          </li>
-        </ul>
-
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          6.2 Best Practices
-        </h3>
-        <div class="bg-gray-50 p-4 rounded-lg mb-6">
-          <p class="font-semibold mb-2">We recommend:</p>
-          <ul class="list-disc pl-6 text-gray-600">
-            <li>Keeping your operating system and the App updated</li>
-            <li>Using device-level security features</li>
-            <li>Regularly backing up your files before using the App</li>
-            <li>Managing app permissions through your device settings</li>
-          </ul>
-        </div>
-
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          7. Updates to Privacy Policy
-        </h2>
-        <p class="text-gray-600 mb-6">
-          We may update this Privacy Policy to reflect:
-        </p>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>App changes and improvements</li>
-          <li>Legal and regulatory requirements</li>
-          <li>Security best practices</li>
-        </ul>
-        <p class="text-gray-600 mb-6">
-          Updates will be communicated through the App Store and our website.
-        </p>
-
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          8. Contact Information
-        </h2>
-        <p class="text-gray-600 mb-6">
-          For privacy-related questions or concerns:
-        </p>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>Use the contact form provided on our App Store listing</li>
-          <li>Include "Privacy Policy Question" in your message subject</li>
-        </ul>
-
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          9. Legal Compliance
-        </h2>
-
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          9.1 GDPR Compliance
-        </h3>
-        <p class="text-gray-600 mb-4">
-          Although we don't collect personal data, we adhere to GDPR principles:
-        </p>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>Transparency about data handling</li>
-          <li>Data minimization</li>
-          <li>Privacy by design and default</li>
-          <li>Local processing only</li>
-        </ul>
-
-        <h3 class="text-xl font-semibold text-gray-900 mt-6 mb-3">
-          9.2 App Store Compliance
-        </h3>
-        <p class="text-gray-600 mb-4">The App complies with:</p>
-        <ul class="list-disc pl-6 text-gray-600 mb-6">
-          <li>Apple App Store privacy guidelines</li>
-          <li>Microsoft Store privacy requirements</li>
-          <li>Relevant platform-specific privacy requirements</li>
-        </ul>
-
-        <h2 class="text-2xl font-semibold text-gray-900 mt-8 mb-4">
-          10. Offline Operation
-        </h2>
-        <div class="bg-green-50 border-l-4 border-green-500 p-4 mb-6">
-          <p class="font-semibold text-green-700 mb-2">We emphasize that:</p>
-          <ul class="list-disc pl-6 text-gray-600">
-            <li>The App functions entirely offline</li>
-            <li>No internet connection is required</li>
-            <li>No data is transmitted to external servers</li>
-            <li>All processing occurs locally on your device</li>
-          </ul>
-        </div>
-
-        <hr class="my-8 border-gray-200" />
-
-        <p class="text-gray-600 italic">
-          This privacy policy was last updated on April 2025. By using Photo
-          Organizer, you acknowledge that you have read and understood this
-          Privacy Policy.
-        </p>
-      </div>
-    </div>
-  </div>
-</div>
+  <h2>{{ policy.offline }}</h2>
+  <p><strong>{{ policy.offlineIntro }}</strong></p>
+  <ul>
+    {% for item in policy.offlineItems %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  <hr>
+  <p><em>{{ policy.acknowledgment }}</em></p>
+</article>
