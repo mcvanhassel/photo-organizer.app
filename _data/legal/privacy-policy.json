@@ -1,0 +1,810 @@
+{
+  "en": {
+    "title": "Privacy Policy",
+    "description": "Photo Organizer Privacy Policy - Learn about our privacy-first approach. 100% offline operation, no data collection, complete local processing for your photo organization needs.",
+    "updated": "Last updated: April 2025",
+    "approach": "Privacy-First Approach",
+    "intro": "Photo Organizer is designed with privacy at its core. We don't collect or transmit any of your personal data or files. All operations happen locally on your device.",
+    "website": "1. Website Analytics and Cookies",
+    "websiteText": "Our website (organizer.flipfocus.nl) uses cookies to improve your browsing experience and help us understand how visitors interact with our site.",
+    "cookies": "1.1 Types of Cookies We Use",
+    "essential": "Essential Cookies:",
+    "essentialText": "Required for the website to function properly (always active)",
+    "analytics": "Analytics Cookies:",
+    "analyticsText": "Help us understand website usage through Google Analytics (optional, requires consent)",
+    "google": "1.2 Google Analytics",
+    "googleIntro": "When you consent to analytics cookies, we use Google Analytics to collect anonymous information about:",
+    "googleItems": [
+      "Pages visited and time spent on our website",
+      "General geographic location (country/region level)",
+      "Device and browser information",
+      "How you found our website"
+    ],
+    "googleText": "This data is anonymized and aggregated. We configure Google Analytics with IP anonymization and secure cookie settings to protect your privacy.",
+    "preferences": "1.3 Managing Your Cookie Preferences",
+    "preferencesIntro": "You can manage your cookie preferences at any time:",
+    "manage": "Manage Cookie Preferences",
+    "preferencesText": "You can also disable analytics cookies by setting your browser to block third-party cookies or by using browser extensions that block tracking.",
+    "app": "2. App Privacy (Photo Organizer Desktop Application)",
+    "keyPoints": "2.1 Key Privacy Points",
+    "keyItems": [
+      "The App operates completely offline",
+      "No personal data is collected or transmitted",
+      "All data processing happens locally on your device",
+      "Your files remain under your control at all times",
+      "No analytics or tracking is implemented"
+    ],
+    "storage": "3. Local Data Storage",
+    "settings": "3.1 App Settings",
+    "settingsIntro": "The App stores the following information locally on your device:",
+    "settingItems": [
+      "Source folder selections",
+      "Target folder selection",
+      "Target folder structure preferences",
+      "EXIF data handling preferences",
+      "Display mode settings (light/dark)",
+      "File operation mode (copy/move)",
+      "Temporary file hash cache (automatically expires after 7 days)"
+    ],
+    "logs": "3.2 Log Files",
+    "logItems": [
+      "The App creates local log files for diagnostic purposes",
+      "These logs are stored only on your device",
+      "Log files contain technical information about app operations and any errors",
+      "Log files are never transmitted to us or any third parties",
+      "You can delete these logs at any time through your system's file management"
+    ],
+    "processing": "4. Data Processing",
+    "files": "4.1 File Processing",
+    "fileItems": [
+      "All file operations occur locally on your device",
+      "No files are uploaded or transmitted to external servers",
+      "File metadata (EXIF data) is processed locally",
+      "Generated file hashes are cached locally for 7 days to improve performance"
+    ],
+    "components": "4.2 Third-Party Components",
+    "componentItems": [
+      "The App uses open-source software components",
+      "These components operate locally within the App",
+      "No external API calls are made during operation",
+      "A list of third-party libraries is available in the App's license section"
+    ],
+    "rights": "5. Your Data Rights",
+    "rightsIntro": "While the App doesn't collect personal data, we respect and acknowledge your rights under the GDPR and other privacy regulations:",
+    "rightItems": [
+      "Right to Access: All your data is stored locally on your device",
+      "Right to Erasure: You can delete the App and its data at any time",
+      "Right to Data Portability: All data remains on your device in standard formats",
+      "Right to Information: We're transparent about our privacy practices"
+    ],
+    "security": "6. Data Security",
+    "local": "6.1 Local Storage Security",
+    "localItems": [
+      "All app data is stored in your device's protected app storage",
+      "Security of stored data depends on your device's security settings",
+      "We recommend enabling device encryption for additional protection"
+    ],
+    "practices": "6.2 Best Practices",
+    "recommend": "We recommend:",
+    "practiceItems": [
+      "Keeping your operating system and the App updated",
+      "Using device-level security features",
+      "Regularly backing up your files before using the App",
+      "Managing app permissions through your device settings"
+    ],
+    "updates": "7. Updates to Privacy Policy",
+    "updatesIntro": "We may update this Privacy Policy to reflect:",
+    "updateItems": [
+      "App changes and improvements",
+      "Legal and regulatory requirements",
+      "Security best practices"
+    ],
+    "updatesText": "Updates will be communicated through the App Store and our website.",
+    "contact": "8. Contact Information",
+    "contactIntro": "For privacy-related questions or concerns:",
+    "contactItems": [
+      "Use the contact form provided on our App Store listing",
+      "Include \"Privacy Policy Question\" in your message subject"
+    ],
+    "compliance": "9. Legal Compliance",
+    "gdpr": "9.1 GDPR Compliance",
+    "gdprIntro": "Although we don't collect personal data, we adhere to GDPR principles:",
+    "gdprItems": [
+      "Transparency about data handling",
+      "Data minimization",
+      "Privacy by design and default",
+      "Local processing only"
+    ],
+    "stores": "9.2 App Store Compliance",
+    "storesIntro": "The App complies with:",
+    "storeItems": [
+      "Apple App Store privacy guidelines",
+      "Microsoft Store privacy requirements",
+      "Relevant platform-specific privacy requirements"
+    ],
+    "offline": "10. Offline Operation",
+    "offlineIntro": "We emphasize that:",
+    "offlineItems": [
+      "The App functions entirely offline",
+      "No internet connection is required",
+      "No data is transmitted to external servers",
+      "All processing occurs locally on your device"
+    ],
+    "acknowledgment": "This privacy policy was last updated on April 2025. By using Photo Organizer, you acknowledge that you have read and understood this Privacy Policy."
+  },
+  "nl": {
+    "title": "Privacybeleid",
+    "description": "Lees hoe Photo Organizer je bestanden offline en lokaal verwerkt, welke instellingen de app bewaart en hoe onze website cookies gebruikt.",
+    "updated": "Laatst bijgewerkt: april 2025",
+    "notice": "Deze vertaling is bedoeld als leeshulp.",
+    "original": "Lees het Engelse origineel",
+    "approach": "Privacy staat voorop",
+    "intro": "Bij het ontwerp van Photo Organizer staat privacy centraal. We verzamelen of verzenden geen persoonsgegevens of bestanden van je. Alle bewerkingen vinden lokaal op je apparaat plaats.",
+    "website": "1. Websiteanalyse en cookies",
+    "websiteText": "Onze website (organizer.flipfocus.nl) gebruikt cookies om het surfen prettiger te maken en ons inzicht te geven in hoe bezoekers onze site gebruiken.",
+    "cookies": "1.1 Welke cookies we gebruiken",
+    "essential": "Noodzakelijke cookies:",
+    "essentialText": "Deze zijn nodig om de website goed te laten werken (altijd actief)",
+    "analytics": "Analytische cookies:",
+    "analyticsText": "Deze geven ons via Google Analytics inzicht in het gebruik van de website (optioneel, toestemming vereist)",
+    "google": "1.2 Google Analytics",
+    "googleIntro": "Als je toestemming geeft voor analytische cookies, gebruiken we Google Analytics om anonieme informatie te verzamelen over:",
+    "googleItems": [
+      "De pagina’s die je bezoekt en de tijd die je op onze website doorbrengt",
+      "Je globale geografische locatie (land of regio)",
+      "Je apparaat en browser",
+      "Hoe je onze website hebt gevonden"
+    ],
+    "googleText": "Deze gegevens worden geanonimiseerd en samengevoegd. Om je privacy te beschermen, stellen we Google Analytics zo in dat IP-adressen worden geanonimiseerd en cookies veilig worden ingesteld.",
+    "preferences": "1.3 Je cookievoorkeuren beheren",
+    "preferencesIntro": "Je kunt je cookievoorkeuren op elk moment beheren:",
+    "manage": "Cookievoorkeuren beheren",
+    "preferencesText": "Je kunt analytische cookies ook uitschakelen door je browser zo in te stellen dat deze cookies van derden blokkeert of door browserextensies te gebruiken die tracking blokkeren.",
+    "app": "2. Privacy in de app (desktopapp Photo Organizer)",
+    "keyPoints": "2.1 De belangrijkste punten over privacy",
+    "keyItems": [
+      "De app werkt volledig offline",
+      "Er worden geen persoonsgegevens verzameld of verzonden",
+      "Alle gegevens worden lokaal op je apparaat verwerkt",
+      "Je houdt altijd zelf de controle over je bestanden",
+      "De app bevat geen analyse- of trackingfuncties"
+    ],
+    "storage": "3. Lokale gegevensopslag",
+    "settings": "3.1 App-instellingen",
+    "settingsIntro": "De app bewaart de volgende informatie lokaal op je apparaat:",
+    "settingItems": [
+      "De geselecteerde bronmappen",
+      "De geselecteerde doelmap",
+      "Je voorkeuren voor de structuur van de doelmap",
+      "Je voorkeuren voor de verwerking van EXIF-gegevens",
+      "De instellingen voor de weergavemodus (licht/donker)",
+      "De gekozen bestandsbewerking (kopiëren/verplaatsen)",
+      "Een tijdelijke cache met hashwaarden van bestanden (vervalt automatisch na 7 dagen)"
+    ],
+    "logs": "3.2 Logbestanden",
+    "logItems": [
+      "De app maakt lokale logbestanden aan voor diagnostische doeleinden",
+      "Deze logbestanden worden alleen op je apparaat opgeslagen",
+      "Logbestanden bevatten technische informatie over de werking van de app en eventuele fouten",
+      "Logbestanden worden nooit naar ons of naar derden verzonden",
+      "Je kunt deze logbestanden op elk moment verwijderen via het bestandsbeheer van je systeem"
+    ],
+    "processing": "4. Gegevensverwerking",
+    "files": "4.1 Bestanden verwerken",
+    "fileItems": [
+      "Alle bestandsbewerkingen vinden lokaal op je apparaat plaats",
+      "Er worden geen bestanden geüpload of naar externe servers verzonden",
+      "Metagegevens van bestanden (EXIF-gegevens) worden lokaal verwerkt",
+      "Om de prestaties te verbeteren, worden de berekende hashwaarden van bestanden 7 dagen lokaal in de cache bewaard"
+    ],
+    "components": "4.2 Onderdelen van derden",
+    "componentItems": [
+      "De app gebruikt onderdelen van opensourcesoftware",
+      "Deze onderdelen werken lokaal binnen de app",
+      "Tijdens het gebruik worden geen externe API’s aangeroepen",
+      "In het onderdeel over licenties in de app vind je een lijst met bibliotheken van derden"
+    ],
+    "rights": "5. Je rechten met betrekking tot je gegevens",
+    "rightsIntro": "Hoewel de app geen persoonsgegevens verzamelt, erkennen en respecteren we je rechten op grond van de AVG en andere privacyregels:",
+    "rightItems": [
+      "Recht op inzage: al je gegevens worden lokaal op je apparaat opgeslagen",
+      "Recht op gegevenswissing: je kunt de app en de bijbehorende gegevens op elk moment verwijderen",
+      "Recht op overdraagbaarheid van gegevens: alle gegevens blijven in standaardformaten op je apparaat staan",
+      "Recht op informatie: we zijn open over hoe we met je privacy omgaan"
+    ],
+    "security": "6. Gegevensbeveiliging",
+    "local": "6.1 Beveiliging van lokale opslag",
+    "localItems": [
+      "Alle appgegevens worden opgeslagen in de beveiligde opslagruimte voor apps op je apparaat",
+      "De beveiliging van opgeslagen gegevens hangt af van de beveiligingsinstellingen van je apparaat",
+      "Voor extra bescherming raden we aan de versleuteling van je apparaat in te schakelen"
+    ],
+    "practices": "6.2 Aanbevolen werkwijzen",
+    "recommend": "We raden je aan om:",
+    "practiceItems": [
+      "Je besturingssysteem en de app up-to-date te houden",
+      "De beveiligingsfuncties van je apparaat te gebruiken",
+      "Regelmatig een back-up van je bestanden te maken voordat je de app gebruikt",
+      "Appmachtigingen te beheren via de instellingen van je apparaat"
+    ],
+    "updates": "7. Wijzigingen in het privacybeleid",
+    "updatesIntro": "We kunnen dit privacybeleid aanpassen in verband met:",
+    "updateItems": [
+      "Wijzigingen en verbeteringen in de app",
+      "Eisen uit wet- en regelgeving",
+      "Aanbevolen werkwijzen voor beveiliging"
+    ],
+    "updatesText": "We maken wijzigingen bekend via de App Store en onze website.",
+    "contact": "8. Contactgegevens",
+    "contactIntro": "Bij vragen of zorgen over privacy:",
+    "contactItems": [
+      "Gebruik het contactformulier op onze pagina in de App Store",
+      "Vermeld ‘Privacy Policy Question’ in het onderwerp van je bericht"
+    ],
+    "compliance": "9. Naleving van wet- en regelgeving",
+    "gdpr": "9.1 Naleving van de AVG",
+    "gdprIntro": "Hoewel we geen persoonsgegevens verzamelen, houden we ons aan de beginselen van de AVG:",
+    "gdprItems": [
+      "Transparantie over de omgang met gegevens",
+      "Minimale gegevensverwerking",
+      "Gegevensbescherming door ontwerp en door standaardinstellingen",
+      "Uitsluitend lokale verwerking"
+    ],
+    "stores": "9.2 Naleving van de eisen van appstores",
+    "storesIntro": "De app voldoet aan:",
+    "storeItems": [
+      "De privacyrichtlijnen van de Apple App Store",
+      "De privacyvereisten van de Microsoft Store",
+      "De relevante privacyvereisten per platform"
+    ],
+    "offline": "10. Offline werking",
+    "offlineIntro": "We benadrukken het volgende:",
+    "offlineItems": [
+      "De app werkt volledig offline",
+      "Een internetverbinding is niet nodig",
+      "Er worden geen gegevens naar externe servers verzonden",
+      "Alle verwerking vindt lokaal op je apparaat plaats"
+    ],
+    "acknowledgment": "Dit privacybeleid is voor het laatst bijgewerkt in april 2025. Door Photo Organizer te gebruiken, bevestig je dat je dit privacybeleid hebt gelezen en begrepen."
+  },
+  "de": {
+    "title": "Datenschutzerklärung",
+    "description": "Erfahren Sie, wie Photo Organizer Ihre Dateien offline und lokal verarbeitet, welche Einstellungen die App speichert und wie unsere Website Cookies verwendet.",
+    "updated": "Zuletzt aktualisiert: April 2025",
+    "notice": "Diese Übersetzung dient der leichteren Verständlichkeit.",
+    "original": "Englisches Original lesen",
+    "approach": "Datenschutz steht an erster Stelle",
+    "intro": "Bei der Entwicklung von Photo Organizer steht der Datenschutz im Mittelpunkt. Wir erheben und übermitteln weder Ihre personenbezogenen Daten noch Ihre Dateien. Alle Vorgänge finden lokal auf Ihrem Gerät statt.",
+    "website": "1. Website-Analyse und Cookies",
+    "websiteText": "Unsere Website (organizer.flipfocus.nl) verwendet Cookies, um Ihnen das Surfen angenehmer zu machen und uns zu zeigen, wie Besucher unsere Website nutzen.",
+    "cookies": "1.1 Arten von Cookies, die wir verwenden",
+    "essential": "Notwendige Cookies:",
+    "essentialText": "Diese sind für das ordnungsgemäße Funktionieren der Website erforderlich (immer aktiv)",
+    "analytics": "Analyse-Cookies:",
+    "analyticsText": "Diese helfen uns, die Nutzung der Website mit Google Analytics nachzuvollziehen (optional, Einwilligung erforderlich)",
+    "google": "1.2 Google Analytics",
+    "googleIntro": "Wenn Sie in die Verwendung von Analyse-Cookies einwilligen, erfassen wir mit Google Analytics anonyme Informationen zu folgenden Punkten:",
+    "googleItems": [
+      "Besuchte Seiten und Verweildauer auf unserer Website",
+      "Ungefährer geografischer Standort (Land oder Region)",
+      "Angaben zu Gerät und Browser",
+      "Wie Sie unsere Website gefunden haben"
+    ],
+    "googleText": "Diese Daten werden anonymisiert und zusammengefasst. Zum Schutz Ihrer Privatsphäre konfigurieren wir Google Analytics mit IP-Anonymisierung und sicheren Cookie-Einstellungen.",
+    "preferences": "1.3 Cookie-Einstellungen verwalten",
+    "preferencesIntro": "Sie können Ihre Cookie-Einstellungen jederzeit verwalten:",
+    "manage": "Cookie-Einstellungen verwalten",
+    "preferencesText": "Sie können Analyse-Cookies auch deaktivieren, indem Sie in Ihrem Browser Cookies von Drittanbietern blockieren oder Browsererweiterungen verwenden, die Tracking verhindern.",
+    "app": "2. Datenschutz in der App (Desktop-Anwendung Photo Organizer)",
+    "keyPoints": "2.1 Das Wichtigste zum Datenschutz",
+    "keyItems": [
+      "Die App arbeitet vollständig offline",
+      "Es werden keine personenbezogenen Daten erhoben oder übermittelt",
+      "Die gesamte Datenverarbeitung erfolgt lokal auf Ihrem Gerät",
+      "Sie behalten jederzeit die Kontrolle über Ihre Dateien",
+      "Die App enthält keine Analyse- oder Trackingfunktionen"
+    ],
+    "storage": "3. Lokale Datenspeicherung",
+    "settings": "3.1 App-Einstellungen",
+    "settingsIntro": "Die App speichert folgende Informationen lokal auf Ihrem Gerät:",
+    "settingItems": [
+      "Ausgewählte Quellordner",
+      "Ausgewählter Zielordner",
+      "Einstellungen zur Struktur des Zielordners",
+      "Einstellungen zum Umgang mit EXIF-Daten",
+      "Einstellungen zum Anzeigemodus (hell/dunkel)",
+      "Art der Dateioperation (Kopieren/Verschieben)",
+      "Temporärer Zwischenspeicher für Datei-Hashwerte (läuft nach 7 Tagen automatisch ab)"
+    ],
+    "logs": "3.2 Protokolldateien",
+    "logItems": [
+      "Die App erstellt zu Diagnosezwecken lokale Protokolldateien",
+      "Diese Protokolle werden nur auf Ihrem Gerät gespeichert",
+      "Protokolldateien enthalten technische Informationen zu Vorgängen in der App und etwaigen Fehlern",
+      "Protokolldateien werden niemals an uns oder an Dritte übermittelt",
+      "Sie können diese Protokolle jederzeit über die Dateiverwaltung Ihres Systems löschen"
+    ],
+    "processing": "4. Datenverarbeitung",
+    "files": "4.1 Dateiverarbeitung",
+    "fileItems": [
+      "Alle Dateioperationen erfolgen lokal auf Ihrem Gerät",
+      "Es werden keine Dateien auf externe Server hochgeladen oder an diese übermittelt",
+      "Die Metadaten der Dateien (EXIF-Daten) werden lokal verarbeitet",
+      "Zur Verbesserung der Leistung werden die berechneten Hashwerte der Dateien 7 Tage lang lokal zwischengespeichert"
+    ],
+    "components": "4.2 Komponenten von Drittanbietern",
+    "componentItems": [
+      "Die App verwendet Open-Source-Softwarekomponenten",
+      "Diese Komponenten arbeiten lokal innerhalb der App",
+      "Während des Betriebs werden keine externen APIs aufgerufen",
+      "Eine Liste der Bibliotheken von Drittanbietern finden Sie im Lizenzbereich der App"
+    ],
+    "rights": "5. Ihre Datenschutzrechte",
+    "rightsIntro": "Obwohl die App keine personenbezogenen Daten erhebt, erkennen wir Ihre Rechte gemäß der DSGVO und anderen Datenschutzvorschriften an und respektieren sie:",
+    "rightItems": [
+      "Recht auf Auskunft: Alle Ihre Daten werden lokal auf Ihrem Gerät gespeichert",
+      "Recht auf Löschung: Sie können die App und ihre Daten jederzeit löschen",
+      "Recht auf Datenübertragbarkeit: Alle Daten verbleiben in Standardformaten auf Ihrem Gerät",
+      "Recht auf Information: Wir informieren transparent über unsere Datenschutzpraktiken"
+    ],
+    "security": "6. Datensicherheit",
+    "local": "6.1 Sicherheit der lokalen Speicherung",
+    "localItems": [
+      "Alle App-Daten werden im geschützten App-Speicher Ihres Geräts abgelegt",
+      "Die Sicherheit der gespeicherten Daten hängt von den Sicherheitseinstellungen Ihres Geräts ab",
+      "Für zusätzlichen Schutz empfehlen wir, die Geräteverschlüsselung zu aktivieren"
+    ],
+    "practices": "6.2 Bewährte Vorgehensweisen",
+    "recommend": "Wir empfehlen Ihnen:",
+    "practiceItems": [
+      "Halten Sie Ihr Betriebssystem und die App auf dem neuesten Stand",
+      "Nutzen Sie die Sicherheitsfunktionen Ihres Geräts",
+      "Sichern Sie Ihre Dateien regelmäßig, bevor Sie die App verwenden",
+      "Verwalten Sie die App-Berechtigungen über die Einstellungen Ihres Geräts"
+    ],
+    "updates": "7. Aktualisierungen der Datenschutzerklärung",
+    "updatesIntro": "Wir können diese Datenschutzerklärung aktualisieren, um Folgendes zu berücksichtigen:",
+    "updateItems": [
+      "Änderungen und Verbesserungen der App",
+      "Gesetzliche und regulatorische Anforderungen",
+      "Bewährte Sicherheitsmaßnahmen"
+    ],
+    "updatesText": "Über Aktualisierungen informieren wir im App Store und auf unserer Website.",
+    "contact": "8. Kontakt",
+    "contactIntro": "Bei Fragen oder Bedenken zum Datenschutz:",
+    "contactItems": [
+      "Verwenden Sie das Kontaktformular auf unserer Seite im App Store",
+      "Geben Sie im Betreff Ihrer Nachricht „Privacy Policy Question“ an"
+    ],
+    "compliance": "9. Einhaltung rechtlicher Vorgaben",
+    "gdpr": "9.1 Einhaltung der DSGVO",
+    "gdprIntro": "Obwohl wir keine personenbezogenen Daten erheben, beachten wir die Grundsätze der DSGVO:",
+    "gdprItems": [
+      "Transparenz beim Umgang mit Daten",
+      "Datenminimierung",
+      "Datenschutz durch Technikgestaltung und durch datenschutzfreundliche Voreinstellungen",
+      "Ausschließlich lokale Verarbeitung"
+    ],
+    "stores": "9.2 Einhaltung der Vorgaben der App Stores",
+    "storesIntro": "Die App erfüllt folgende Vorgaben:",
+    "storeItems": [
+      "Datenschutzrichtlinien des Apple App Store",
+      "Datenschutzanforderungen des Microsoft Store",
+      "Einschlägige plattformspezifische Datenschutzanforderungen"
+    ],
+    "offline": "10. Offline-Betrieb",
+    "offlineIntro": "Wir betonen ausdrücklich:",
+    "offlineItems": [
+      "Die App funktioniert vollständig offline",
+      "Es ist keine Internetverbindung erforderlich",
+      "Es werden keine Daten an externe Server übertragen",
+      "Die gesamte Verarbeitung erfolgt lokal auf Ihrem Gerät"
+    ],
+    "acknowledgment": "Diese Datenschutzerklärung wurde zuletzt im April 2025 aktualisiert. Durch die Nutzung von Photo Organizer bestätigen Sie, dass Sie diese Datenschutzerklärung gelesen und verstanden haben."
+  },
+  "fr": {
+    "title": "Politique de confidentialité",
+    "description": "Découvrez comment Photo Organizer traite vos fichiers localement et hors ligne, quels réglages l’application conserve et comment notre site utilise les cookies.",
+    "updated": "Dernière mise à jour : avril 2025",
+    "notice": "Cette traduction est fournie pour faciliter la lecture.",
+    "original": "Consulter l’original en anglais",
+    "approach": "La confidentialité avant tout",
+    "intro": "Le respect de la vie privée est au cœur de la conception de Photo Organizer. Nous ne collectons ni ne transmettons vos données personnelles ou vos fichiers. Toutes les opérations se déroulent localement sur votre appareil.",
+    "website": "1. Analyse de fréquentation du site et cookies",
+    "websiteText": "Notre site web (organizer.flipfocus.nl) utilise des cookies pour améliorer votre expérience de navigation et nous aider à comprendre comment les visiteurs utilisent le site.",
+    "cookies": "1.1 Types de cookies utilisés",
+    "essential": "Cookies essentiels :",
+    "essentialText": "Indispensables au bon fonctionnement du site (toujours actifs)",
+    "analytics": "Cookies d’analyse :",
+    "analyticsText": "Ils nous aident à comprendre l’utilisation du site grâce à Google Analytics (facultatifs, soumis à votre consentement)",
+    "google": "1.2 Google Analytics",
+    "googleIntro": "Si vous acceptez les cookies d’analyse, nous utilisons Google Analytics pour recueillir des informations anonymes sur :",
+    "googleItems": [
+      "Les pages consultées et le temps passé sur notre site",
+      "Votre localisation géographique approximative (pays ou région)",
+      "Votre appareil et votre navigateur",
+      "La manière dont vous avez trouvé notre site"
+    ],
+    "googleText": "Ces données sont anonymisées et agrégées. Pour protéger votre vie privée, nous configurons Google Analytics de manière à anonymiser les adresses IP et à utiliser des paramètres sécurisés pour les cookies.",
+    "preferences": "1.3 Gestion de vos préférences en matière de cookies",
+    "preferencesIntro": "Vous pouvez gérer vos préférences en matière de cookies à tout moment :",
+    "manage": "Gérer mes préférences de cookies",
+    "preferencesText": "Vous pouvez également désactiver les cookies d’analyse en configurant votre navigateur pour bloquer les cookies tiers ou en utilisant des extensions qui bloquent le suivi.",
+    "app": "2. Confidentialité dans l’application de bureau Photo Organizer",
+    "keyPoints": "2.1 Points essentiels sur la confidentialité",
+    "keyItems": [
+      "L’application fonctionne entièrement hors ligne",
+      "Aucune donnée personnelle n’est collectée ni transmise",
+      "Toutes les données sont traitées localement sur votre appareil",
+      "Vous gardez à tout moment le contrôle de vos fichiers",
+      "L’application n’intègre aucun dispositif d’analyse ou de suivi"
+    ],
+    "storage": "3. Stockage local des données",
+    "settings": "3.1 Paramètres de l’application",
+    "settingsIntro": "L’application conserve les informations suivantes localement sur votre appareil :",
+    "settingItems": [
+      "Les dossiers sources sélectionnés",
+      "Le dossier de destination sélectionné",
+      "Les préférences de structure du dossier de destination",
+      "Les préférences de traitement des données EXIF",
+      "Les paramètres du mode d’affichage (clair/sombre)",
+      "Le mode de gestion des fichiers (copie/déplacement)",
+      "Un cache temporaire des empreintes de hachage des fichiers (expiration automatique au bout de 7 jours)"
+    ],
+    "logs": "3.2 Fichiers journaux",
+    "logItems": [
+      "L’application crée des fichiers journaux locaux à des fins de diagnostic",
+      "Ces journaux sont conservés uniquement sur votre appareil",
+      "Ils contiennent des informations techniques sur les opérations de l’application et les éventuelles erreurs",
+      "Les fichiers journaux ne nous sont jamais transmis et ne sont jamais communiqués à des tiers",
+      "Vous pouvez les supprimer à tout moment à l’aide du gestionnaire de fichiers de votre système"
+    ],
+    "processing": "4. Traitement des données",
+    "files": "4.1 Traitement des fichiers",
+    "fileItems": [
+      "Toutes les opérations sur les fichiers s’effectuent localement sur votre appareil",
+      "Aucun fichier n’est téléversé ni transmis à des serveurs externes",
+      "Les métadonnées des fichiers (données EXIF) sont traitées localement",
+      "Les empreintes de hachage calculées pour les fichiers sont mises en cache localement pendant 7 jours pour améliorer les performances"
+    ],
+    "components": "4.2 Composants tiers",
+    "componentItems": [
+      "L’application utilise des composants logiciels open source",
+      "Ces composants fonctionnent localement au sein de l’application",
+      "Aucun appel à une API externe n’est effectué pendant le fonctionnement de l’application",
+      "La liste des bibliothèques tierces figure dans la section de l’application consacrée aux licences"
+    ],
+    "rights": "5. Vos droits sur vos données",
+    "rightsIntro": "Bien que l’application ne collecte pas de données personnelles, nous reconnaissons et respectons vos droits au titre du RGPD et des autres réglementations relatives à la protection de la vie privée :",
+    "rightItems": [
+      "Droit d’accès : toutes vos données sont stockées localement sur votre appareil",
+      "Droit à l’effacement : vous pouvez supprimer l’application et ses données à tout moment",
+      "Droit à la portabilité des données : toutes les données restent sur votre appareil dans des formats standard",
+      "Droit à l’information : nous faisons preuve de transparence quant à nos pratiques en matière de confidentialité"
+    ],
+    "security": "6. Sécurité des données",
+    "local": "6.1 Sécurité du stockage local",
+    "localItems": [
+      "Toutes les données de l’application sont conservées dans l’espace de stockage protégé réservé aux applications sur votre appareil",
+      "La sécurité des données stockées dépend des paramètres de sécurité de votre appareil",
+      "Pour une protection supplémentaire, nous vous recommandons d’activer le chiffrement de votre appareil"
+    ],
+    "practices": "6.2 Bonnes pratiques",
+    "recommend": "Nous vous recommandons de :",
+    "practiceItems": [
+      "Maintenir votre système d’exploitation et l’application à jour",
+      "Utiliser les fonctions de sécurité de votre appareil",
+      "Sauvegarder régulièrement vos fichiers avant d’utiliser l’application",
+      "Gérer les autorisations de l’application dans les paramètres de votre appareil"
+    ],
+    "updates": "7. Mises à jour de la politique de confidentialité",
+    "updatesIntro": "Nous pouvons mettre à jour cette politique de confidentialité pour tenir compte :",
+    "updateItems": [
+      "Des modifications et améliorations de l’application",
+      "Des exigences légales et réglementaires",
+      "Des bonnes pratiques en matière de sécurité"
+    ],
+    "updatesText": "Les mises à jour seront annoncées sur l’App Store et sur notre site web.",
+    "contact": "8. Coordonnées",
+    "contactIntro": "Pour toute question ou préoccupation relative à la confidentialité :",
+    "contactItems": [
+      "Utilisez le formulaire de contact disponible sur notre fiche dans l’App Store",
+      "Indiquez « Privacy Policy Question » dans l’objet de votre message"
+    ],
+    "compliance": "9. Conformité aux obligations légales",
+    "gdpr": "9.1 Conformité au RGPD",
+    "gdprIntro": "Bien que nous ne collections pas de données personnelles, nous respectons les principes du RGPD :",
+    "gdprItems": [
+      "Transparence sur le traitement des données",
+      "Minimisation des données",
+      "Protection des données dès la conception et par défaut",
+      "Traitement exclusivement local"
+    ],
+    "stores": "9.2 Conformité aux règles des boutiques d’applications",
+    "storesIntro": "L’application respecte :",
+    "storeItems": [
+      "Les consignes de confidentialité de l’App Store d’Apple",
+      "Les exigences de confidentialité du Microsoft Store",
+      "Les exigences de confidentialité propres à chaque plateforme concernée"
+    ],
+    "offline": "10. Fonctionnement hors ligne",
+    "offlineIntro": "Nous tenons à souligner les points suivants :",
+    "offlineItems": [
+      "L’application fonctionne entièrement hors ligne",
+      "Aucune connexion à Internet n’est nécessaire",
+      "Aucune donnée n’est transmise à des serveurs externes",
+      "Tous les traitements sont effectués localement sur votre appareil"
+    ],
+    "acknowledgment": "Cette politique de confidentialité a été mise à jour pour la dernière fois en avril 2025. En utilisant Photo Organizer, vous reconnaissez avoir lu et compris cette politique de confidentialité."
+  },
+  "es": {
+    "title": "Política de privacidad",
+    "description": "Descubre cómo Photo Organizer procesa tus archivos localmente y sin conexión, qué ajustes guarda la aplicación y cómo utiliza las cookies nuestro sitio web.",
+    "updated": "Última actualización: abril de 2025",
+    "notice": "Esta traducción se ofrece para facilitar la lectura.",
+    "original": "Consultar el original en inglés",
+    "approach": "La privacidad es lo primero",
+    "intro": "La privacidad es la base del diseño de Photo Organizer. No recopilamos ni transmitimos tus datos personales ni tus archivos. Todas las operaciones se realizan localmente en tu dispositivo.",
+    "website": "1. Análisis del sitio web y cookies",
+    "websiteText": "Nuestro sitio web (organizer.flipfocus.nl) utiliza cookies para mejorar tu experiencia de navegación y ayudarnos a entender cómo interactúan los visitantes con el sitio.",
+    "cookies": "1.1 Tipos de cookies que utilizamos",
+    "essential": "Cookies esenciales:",
+    "essentialText": "Son necesarias para que el sitio web funcione correctamente (siempre activas)",
+    "analytics": "Cookies de análisis:",
+    "analyticsText": "Nos ayudan a entender cómo se utiliza el sitio web mediante Google Analytics (opcionales, requieren tu consentimiento)",
+    "google": "1.2 Google Analytics",
+    "googleIntro": "Si aceptas las cookies de análisis, utilizamos Google Analytics para recopilar información anónima sobre:",
+    "googleItems": [
+      "Las páginas que visitas y el tiempo que pasas en nuestro sitio web",
+      "Tu ubicación geográfica aproximada (país o región)",
+      "Tu dispositivo y navegador",
+      "Cómo encontraste nuestro sitio web"
+    ],
+    "googleText": "Estos datos se anonimizan y se agrupan. Para proteger tu privacidad, configuramos Google Analytics con anonimización de direcciones IP y ajustes seguros para las cookies.",
+    "preferences": "1.3 Gestión de tus preferencias de cookies",
+    "preferencesIntro": "Puedes gestionar tus preferencias de cookies en cualquier momento:",
+    "manage": "Gestionar preferencias de cookies",
+    "preferencesText": "También puedes desactivar las cookies de análisis configurando tu navegador para que bloquee las cookies de terceros o utilizando extensiones que impidan el seguimiento.",
+    "app": "2. Privacidad en la aplicación de escritorio Photo Organizer",
+    "keyPoints": "2.1 Aspectos clave de la privacidad",
+    "keyItems": [
+      "La aplicación funciona totalmente sin conexión",
+      "No se recopilan ni se transmiten datos personales",
+      "Todos los datos se procesan localmente en tu dispositivo",
+      "Mantienes el control de tus archivos en todo momento",
+      "La aplicación no incorpora sistemas de análisis ni de seguimiento"
+    ],
+    "storage": "3. Almacenamiento local de datos",
+    "settings": "3.1 Ajustes de la aplicación",
+    "settingsIntro": "La aplicación guarda la siguiente información localmente en tu dispositivo:",
+    "settingItems": [
+      "Las carpetas de origen seleccionadas",
+      "La carpeta de destino seleccionada",
+      "Las preferencias de estructura de la carpeta de destino",
+      "Las preferencias de tratamiento de datos EXIF",
+      "Los ajustes del modo de visualización (claro/oscuro)",
+      "El modo de operación con los archivos (copiar/mover)",
+      "Una caché temporal de los valores hash de los archivos (caduca automáticamente a los 7 días)"
+    ],
+    "logs": "3.2 Archivos de registro",
+    "logItems": [
+      "La aplicación crea archivos de registro locales con fines de diagnóstico",
+      "Estos registros se guardan únicamente en tu dispositivo",
+      "Los archivos de registro contienen información técnica sobre las operaciones de la aplicación y los posibles errores",
+      "Los archivos de registro nunca se nos transmiten ni se envían a terceros",
+      "Puedes eliminar estos registros en cualquier momento mediante el gestor de archivos de tu sistema"
+    ],
+    "processing": "4. Tratamiento de datos",
+    "files": "4.1 Procesamiento de archivos",
+    "fileItems": [
+      "Todas las operaciones con archivos se realizan localmente en tu dispositivo",
+      "No se suben ni se transmiten archivos a servidores externos",
+      "Los metadatos de los archivos (datos EXIF) se procesan localmente",
+      "Los valores hash generados para los archivos se guardan en la caché local durante 7 días para mejorar el rendimiento"
+    ],
+    "components": "4.2 Componentes de terceros",
+    "componentItems": [
+      "La aplicación utiliza componentes de software de código abierto",
+      "Estos componentes funcionan localmente dentro de la aplicación",
+      "Durante el funcionamiento de la aplicación no se realizan llamadas a API externas",
+      "La sección de licencias de la aplicación incluye una lista de bibliotecas de terceros"
+    ],
+    "rights": "5. Tus derechos sobre tus datos",
+    "rightsIntro": "Aunque la aplicación no recopila datos personales, reconocemos y respetamos tus derechos en virtud del RGPD y otras normas de privacidad:",
+    "rightItems": [
+      "Derecho de acceso: todos tus datos se guardan localmente en tu dispositivo",
+      "Derecho de supresión: puedes eliminar la aplicación y sus datos en cualquier momento",
+      "Derecho a la portabilidad de los datos: todos los datos permanecen en tu dispositivo en formatos estándar",
+      "Derecho a la información: somos transparentes sobre nuestras prácticas de privacidad"
+    ],
+    "security": "6. Seguridad de los datos",
+    "local": "6.1 Seguridad del almacenamiento local",
+    "localItems": [
+      "Todos los datos de la aplicación se guardan en el espacio de almacenamiento protegido de tu dispositivo reservado para las aplicaciones",
+      "La seguridad de los datos almacenados depende de los ajustes de seguridad de tu dispositivo",
+      "Para mayor protección, recomendamos activar el cifrado del dispositivo"
+    ],
+    "practices": "6.2 Buenas prácticas",
+    "recommend": "Te recomendamos:",
+    "practiceItems": [
+      "Mantener actualizados el sistema operativo y la aplicación",
+      "Utilizar las funciones de seguridad de tu dispositivo",
+      "Hacer copias de seguridad de tus archivos con regularidad antes de utilizar la aplicación",
+      "Gestionar los permisos de la aplicación desde los ajustes de tu dispositivo"
+    ],
+    "updates": "7. Actualizaciones de la política de privacidad",
+    "updatesIntro": "Podemos actualizar esta política de privacidad para reflejar:",
+    "updateItems": [
+      "Cambios y mejoras en la aplicación",
+      "Requisitos legales y reglamentarios",
+      "Buenas prácticas de seguridad"
+    ],
+    "updatesText": "Comunicaremos las actualizaciones a través del App Store y de nuestro sitio web.",
+    "contact": "8. Información de contacto",
+    "contactIntro": "Si tienes preguntas o inquietudes sobre la privacidad:",
+    "contactItems": [
+      "Utiliza el formulario de contacto disponible en nuestra ficha del App Store",
+      "Incluye «Privacy Policy Question» en el asunto de tu mensaje"
+    ],
+    "compliance": "9. Cumplimiento normativo",
+    "gdpr": "9.1 Cumplimiento del RGPD",
+    "gdprIntro": "Aunque no recopilamos datos personales, respetamos los principios del RGPD:",
+    "gdprItems": [
+      "Transparencia en el tratamiento de los datos",
+      "Minimización de datos",
+      "Protección de datos desde el diseño y por defecto",
+      "Tratamiento exclusivamente local"
+    ],
+    "stores": "9.2 Cumplimiento de las normas de las tiendas de aplicaciones",
+    "storesIntro": "La aplicación cumple con:",
+    "storeItems": [
+      "Las directrices de privacidad del App Store de Apple",
+      "Los requisitos de privacidad de Microsoft Store",
+      "Los requisitos de privacidad específicos de cada plataforma aplicable"
+    ],
+    "offline": "10. Funcionamiento sin conexión",
+    "offlineIntro": "Queremos destacar lo siguiente:",
+    "offlineItems": [
+      "La aplicación funciona totalmente sin conexión",
+      "No se necesita conexión a Internet",
+      "No se transmiten datos a servidores externos",
+      "Todo el procesamiento se realiza localmente en tu dispositivo"
+    ],
+    "acknowledgment": "Esta política de privacidad se actualizó por última vez en abril de 2025. Al utilizar Photo Organizer, reconoces que has leído y comprendido esta política de privacidad."
+  },
+  "it": {
+    "title": "Informativa sulla privacy",
+    "description": "Scopri come Photo Organizer elabora i file in locale e offline, quali impostazioni salva l’app e come il nostro sito utilizza i cookie.",
+    "updated": "Ultimo aggiornamento: aprile 2025",
+    "notice": "Questa traduzione è fornita per facilitare la lettura.",
+    "original": "Leggi l’originale in inglese",
+    "approach": "La privacy prima di tutto",
+    "intro": "La privacy è al centro della progettazione di Photo Organizer. Non raccogliamo né trasmettiamo i tuoi dati personali o i tuoi file. Tutte le operazioni avvengono in locale sul tuo dispositivo.",
+    "website": "1. Analisi del sito web e cookie",
+    "websiteText": "Il nostro sito web (organizer.flipfocus.nl) utilizza i cookie per migliorare la tua esperienza di navigazione e aiutarci a capire come i visitatori interagiscono con il sito.",
+    "cookies": "1.1 Tipi di cookie che utilizziamo",
+    "essential": "Cookie essenziali:",
+    "essentialText": "Necessari per il corretto funzionamento del sito web (sempre attivi)",
+    "analytics": "Cookie di analisi:",
+    "analyticsText": "Ci aiutano a capire come viene utilizzato il sito tramite Google Analytics (facoltativi, richiedono il tuo consenso)",
+    "google": "1.2 Google Analytics",
+    "googleIntro": "Se acconsenti all’uso dei cookie di analisi, utilizziamo Google Analytics per raccogliere informazioni anonime su:",
+    "googleItems": [
+      "Le pagine visitate e il tempo trascorso sul nostro sito web",
+      "La tua posizione geografica approssimativa (paese o regione)",
+      "Il tuo dispositivo e il tuo browser",
+      "Come hai trovato il nostro sito web"
+    ],
+    "googleText": "Questi dati vengono anonimizzati e aggregati. Per proteggere la tua privacy, configuriamo Google Analytics con l’anonimizzazione degli indirizzi IP e impostazioni sicure per i cookie.",
+    "preferences": "1.3 Gestione delle preferenze sui cookie",
+    "preferencesIntro": "Puoi gestire le tue preferenze sui cookie in qualsiasi momento:",
+    "manage": "Gestisci le preferenze sui cookie",
+    "preferencesText": "Puoi anche disattivare i cookie di analisi impostando il browser in modo che blocchi i cookie di terze parti o utilizzando estensioni che impediscono il tracciamento.",
+    "app": "2. Privacy nell’applicazione desktop Photo Organizer",
+    "keyPoints": "2.1 Aspetti principali della privacy",
+    "keyItems": [
+      "L’app funziona interamente offline",
+      "Non vengono raccolti né trasmessi dati personali",
+      "Tutti i dati vengono elaborati in locale sul tuo dispositivo",
+      "Mantieni sempre il controllo dei tuoi file",
+      "L’app non integra sistemi di analisi o tracciamento"
+    ],
+    "storage": "3. Archiviazione locale dei dati",
+    "settings": "3.1 Impostazioni dell’app",
+    "settingsIntro": "L’app memorizza le seguenti informazioni in locale sul tuo dispositivo:",
+    "settingItems": [
+      "Le cartelle di origine selezionate",
+      "La cartella di destinazione selezionata",
+      "Le preferenze per la struttura della cartella di destinazione",
+      "Le preferenze per la gestione dei dati EXIF",
+      "Le impostazioni della modalità di visualizzazione (chiara/scura)",
+      "La modalità di gestione dei file (copia/spostamento)",
+      "Una cache temporanea dei valori hash dei file (scade automaticamente dopo 7 giorni)"
+    ],
+    "logs": "3.2 File di registro",
+    "logItems": [
+      "L’app crea file di registro locali a fini diagnostici",
+      "Questi registri sono conservati solo sul tuo dispositivo",
+      "I file di registro contengono informazioni tecniche sulle operazioni dell’app e sugli eventuali errori",
+      "I file di registro non vengono mai trasmessi a noi o a terzi",
+      "Puoi eliminare questi registri in qualsiasi momento tramite il gestore di file del tuo sistema"
+    ],
+    "processing": "4. Trattamento dei dati",
+    "files": "4.1 Elaborazione dei file",
+    "fileItems": [
+      "Tutte le operazioni sui file avvengono in locale sul tuo dispositivo",
+      "Nessun file viene caricato o trasmesso a server esterni",
+      "I metadati dei file (dati EXIF) vengono elaborati in locale",
+      "I valori hash generati per i file vengono conservati nella cache locale per 7 giorni per migliorare le prestazioni"
+    ],
+    "components": "4.2 Componenti di terze parti",
+    "componentItems": [
+      "L’app utilizza componenti software open source",
+      "Questi componenti funzionano in locale all’interno dell’app",
+      "Durante il funzionamento non vengono effettuate chiamate ad API esterne",
+      "L’elenco delle librerie di terze parti è disponibile nella sezione dell’app dedicata alle licenze"
+    ],
+    "rights": "5. I tuoi diritti in materia di dati",
+    "rightsIntro": "Anche se l’app non raccoglie dati personali, riconosciamo e rispettiamo i tuoi diritti ai sensi del GDPR e delle altre normative sulla privacy:",
+    "rightItems": [
+      "Diritto di accesso: tutti i tuoi dati sono conservati in locale sul tuo dispositivo",
+      "Diritto alla cancellazione: puoi eliminare l’app e i suoi dati in qualsiasi momento",
+      "Diritto alla portabilità dei dati: tutti i dati rimangono sul tuo dispositivo in formati standard",
+      "Diritto all’informazione: siamo trasparenti sulle nostre pratiche in materia di privacy"
+    ],
+    "security": "6. Sicurezza dei dati",
+    "local": "6.1 Sicurezza dell’archiviazione locale",
+    "localItems": [
+      "Tutti i dati dell’app sono conservati nello spazio di archiviazione protetto riservato alle app sul tuo dispositivo",
+      "La sicurezza dei dati memorizzati dipende dalle impostazioni di sicurezza del tuo dispositivo",
+      "Per una maggiore protezione, consigliamo di attivare la crittografia del dispositivo"
+    ],
+    "practices": "6.2 Buone pratiche",
+    "recommend": "Ti consigliamo di:",
+    "practiceItems": [
+      "Mantenere aggiornati il sistema operativo e l’app",
+      "Utilizzare le funzioni di sicurezza del dispositivo",
+      "Eseguire regolarmente il backup dei file prima di utilizzare l’app",
+      "Gestire le autorizzazioni dell’app tramite le impostazioni del dispositivo"
+    ],
+    "updates": "7. Aggiornamenti dell’informativa sulla privacy",
+    "updatesIntro": "Possiamo aggiornare la presente informativa sulla privacy per tenere conto di:",
+    "updateItems": [
+      "Modifiche e miglioramenti dell’app",
+      "Obblighi di legge e requisiti normativi",
+      "Buone pratiche di sicurezza"
+    ],
+    "updatesText": "Gli aggiornamenti saranno comunicati tramite l’App Store e il nostro sito web.",
+    "contact": "8. Contatti",
+    "contactIntro": "Per domande o dubbi sulla privacy:",
+    "contactItems": [
+      "Utilizza il modulo di contatto disponibile nella nostra scheda sull’App Store",
+      "Includi «Privacy Policy Question» nell’oggetto del messaggio"
+    ],
+    "compliance": "9. Conformità normativa",
+    "gdpr": "9.1 Conformità al GDPR",
+    "gdprIntro": "Pur non raccogliendo dati personali, rispettiamo i principi del GDPR:",
+    "gdprItems": [
+      "Trasparenza sul trattamento dei dati",
+      "Minimizzazione dei dati",
+      "Protezione dei dati fin dalla progettazione e per impostazione predefinita",
+      "Trattamento esclusivamente locale"
+    ],
+    "stores": "9.2 Conformità ai requisiti degli store",
+    "storesIntro": "L’app rispetta:",
+    "storeItems": [
+      "Le linee guida sulla privacy dell’App Store di Apple",
+      "I requisiti di privacy del Microsoft Store",
+      "I requisiti di privacy applicabili a ciascuna piattaforma"
+    ],
+    "offline": "10. Funzionamento offline",
+    "offlineIntro": "Teniamo a sottolineare che:",
+    "offlineItems": [
+      "L’app funziona interamente offline",
+      "Non è necessaria una connessione a Internet",
+      "Nessun dato viene trasmesso a server esterni",
+      "Tutte le elaborazioni avvengono in locale sul tuo dispositivo"
+    ],
+    "acknowledgment": "La presente informativa sulla privacy è stata aggiornata l’ultima volta ad aprile 2025. Utilizzando Photo Organizer, confermi di aver letto e compreso la presente informativa sulla privacy."
+  }
+}

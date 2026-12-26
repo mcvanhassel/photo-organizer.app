@@ -1,0 +1,570 @@
+{
+  "en": {
+    "title": "Terms of Service",
+    "description": "Photo Organizer Terms of Service - License terms, usage guidelines, support policy, and legal information for our photo organization desktop application.",
+    "updated": "Last updated: April 2025",
+    "agreement": "1. Agreement to Terms",
+    "agreementText": "By downloading, installing, or using Photo Organizer (the \"App\"), you agree to be bound by these Terms of Service. If you disagree with any part of these terms, you do not have permission to use the App.",
+    "license": "2. License and Distribution",
+    "distribution": "2.1 Distribution",
+    "distributionText": "The App is distributed exclusively through the Apple App Store and Microsoft Store (\"App Stores\"). All downloads and installations must be performed through these official channels.",
+    "licenseTerms": "2.2 License Terms",
+    "licenseItems": [
+      "The App is licensed, not sold, to you for use under these terms",
+      "Your license is for personal use and grants you the right to install and use the App on multiple devices associated with your App Store account",
+      "The license is perpetual (one-time purchase) for the current version and any updates we choose to provide",
+      "You may not transfer or resell your license to any third party"
+    ],
+    "privacy": "3. Privacy and Data Handling",
+    "collection": "3.1 Data Collection",
+    "collectionItems": [
+      "The App operates entirely offline and does not collect any usage data or analytics",
+      "No personal information is transmitted to our servers or third parties",
+      "All user preferences and settings are stored locally on your device"
+    ],
+    "files": "3.2 File Handling",
+    "important": "IMPORTANT:",
+    "fileItems": [
+      "Always backup your files before using the App",
+      "We strongly recommend creating copies of your original files rather than moving them",
+      "The App processes files locally on your device; we have no access to your files"
+    ],
+    "usage": "4. Performance and Usage Guidelines",
+    "performance": "4.1 Performance Recommendations",
+    "performanceItems": [
+      "For optimal performance, we recommend processing fewer than 5,000 files at once",
+      "Processing large volumes of files may significantly impact the App's performance",
+      "System performance depends on your device's specifications and available resources"
+    ],
+    "restrictions": "4.2 Usage Restrictions",
+    "restrictionItems": [
+      "You may use the App for both personal and commercial purposes",
+      "You may not use the App for any illegal activities",
+      "You must comply with all applicable laws and regulations",
+      "You must comply with the respective App Store's terms of service"
+    ],
+    "updates": "5. Updates and Support",
+    "maintenance": "5.1 Updates and Maintenance",
+    "maintenanceItems": [
+      "Critical functional and security bugs will be addressed for the latest release for a period of two years from purchase",
+      "Major version updates (new features) may be included but are not guaranteed"
+    ],
+    "reserved": "We reserve the right to:",
+    "reservedItems": [
+      "Discontinue the App at any time",
+      "Release future major versions as separate paid products",
+      "Modify or discontinue any features or functionality"
+    ],
+    "support": "5.2 Technical Support",
+    "supportItems": [
+      "Support is provided on a self-service basis through our documentation and community resources",
+      "While you may reach out via our contact form, we do not guarantee response times or resolution",
+      "Additional support options may be offered at our discretion"
+    ],
+    "payments": "6. Refunds and Payments",
+    "refunds": "6.1 Refund Policy",
+    "refundItems": [
+      "Refunds are handled exclusively through the respective App Stores",
+      "We honor the standard refund policies of the App Stores",
+      "Contact the respective App Store for refund requests"
+    ],
+    "disclaimer": "7. Disclaimer and Liability",
+    "warranty": "7.1 Warranty Disclaimer",
+    "warrantyText": "THE APP IS PROVIDED \"AS IS\" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. WE SPECIFICALLY DISCLAIM ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.",
+    "liability": "7.2 Limitation of Liability",
+    "loss": "We are not liable for any data loss, damage, or any other negative consequences resulting from the use of the App",
+    "responsibility": "You are solely responsible for:",
+    "responsibilityItems": [
+      "Backing up your files before using the App",
+      "Verifying the results of any file operations",
+      "Any consequences of using the App"
+    ],
+    "limit": "Our total liability for any claims relating to the App shall not exceed the amount you paid for the App",
+    "law": "8. Governing Law",
+    "jurisdiction": "8.1 Jurisdiction",
+    "jurisdictionItems": [
+      "These terms are governed by the laws of The Netherlands",
+      "Any disputes shall be subject to the exclusive jurisdiction of the courts of The Netherlands"
+    ],
+    "changes": "9. Changes to Terms",
+    "changesText": "We reserve the right to modify these terms at any time. We will notify users of any changes through the App or App Store updates.",
+    "contact": "10. Contact Information",
+    "contactText": "For questions about these Terms, please contact us through our website's contact form.",
+    "acknowledgment": "By using Photo Organizer, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service."
+  },
+  "nl": {
+    "title": "Gebruiksvoorwaarden",
+    "description": "De gebruiksvoorwaarden van Photo Organizer: licentievoorwaarden, richtlijnen voor gebruik, ondersteuning en juridische informatie over de desktopapp.",
+    "updated": "Laatst bijgewerkt: april 2025",
+    "notice": "Deze vertaling is bedoeld als leeshulp.",
+    "original": "Lees het Engelse origineel",
+    "agreement": "1. Instemming met de voorwaarden",
+    "agreementText": "Door Photo Organizer (de ‘app’) te downloaden, te installeren of te gebruiken, ga je ermee akkoord dat deze gebruiksvoorwaarden bindend voor je zijn. Als je het met enig onderdeel van deze voorwaarden niet eens bent, mag je de app niet gebruiken.",
+    "license": "2. Licentie en distributie",
+    "distribution": "2.1 Distributie",
+    "distributionText": "De app wordt uitsluitend aangeboden via de Apple App Store en de Microsoft Store (de ‘appstores’). Je mag de app alleen via deze officiële kanalen downloaden en installeren.",
+    "licenseTerms": "2.2 Licentievoorwaarden",
+    "licenseItems": [
+      "Je krijgt een licentie om de app onder deze voorwaarden te gebruiken. De app wordt niet aan je verkocht",
+      "Je licentie is voor persoonlijk gebruik en geeft je het recht de app te installeren en te gebruiken op meerdere apparaten die aan je appstore-account zijn gekoppeld",
+      "De licentie geldt voor onbepaalde tijd (eenmalige aankoop) voor de huidige versie en alle updates die we besluiten aan te bieden",
+      "Je mag je licentie niet aan derden overdragen of doorverkopen"
+    ],
+    "privacy": "3. Privacy en omgang met gegevens",
+    "collection": "3.1 Gegevensverzameling",
+    "collectionItems": [
+      "De app werkt volledig offline en verzamelt geen gebruiksgegevens of analysegegevens",
+      "Er worden geen persoonsgegevens naar onze servers of naar derden verzonden",
+      "Alle gebruikersvoorkeuren en instellingen worden lokaal op je apparaat opgeslagen"
+    ],
+    "files": "3.2 Omgang met bestanden",
+    "important": "BELANGRIJK:",
+    "fileItems": [
+      "Maak altijd een back-up van je bestanden voordat je de app gebruikt",
+      "We raden je sterk aan je originele bestanden te kopiëren in plaats van ze te verplaatsen",
+      "De app verwerkt bestanden lokaal op je apparaat. Wij hebben geen toegang tot je bestanden"
+    ],
+    "usage": "4. Richtlijnen voor prestaties en gebruik",
+    "performance": "4.1 Aanbevelingen voor optimale prestaties",
+    "performanceItems": [
+      "Voor optimale prestaties raden we aan minder dan 5.000 bestanden tegelijk te verwerken",
+      "Het verwerken van grote aantallen bestanden kan de prestaties van de app aanzienlijk beïnvloeden",
+      "De systeemprestaties zijn afhankelijk van de specificaties van je apparaat en de beschikbare systeembronnen"
+    ],
+    "restrictions": "4.2 Gebruiksbeperkingen",
+    "restrictionItems": [
+      "Je mag de app voor zowel persoonlijke als commerciële doeleinden gebruiken",
+      "Je mag de app niet voor illegale activiteiten gebruiken",
+      "Je moet je aan alle toepasselijke wet- en regelgeving houden",
+      "Je moet je aan de gebruiksvoorwaarden van de betreffende appstore houden"
+    ],
+    "updates": "5. Updates en ondersteuning",
+    "maintenance": "5.1 Updates en onderhoud",
+    "maintenanceItems": [
+      "Gedurende twee jaar vanaf de aankoop pakken we kritieke fouten in de werking en beveiliging van de meest recente versie aan",
+      "Updates naar nieuwe hoofdversies (met nieuwe functies) kunnen inbegrepen zijn, maar dit is niet gegarandeerd"
+    ],
+    "reserved": "We behouden ons het recht voor om:",
+    "reservedItems": [
+      "Op elk moment te stoppen met het aanbieden van de app",
+      "Toekomstige hoofdversies als afzonderlijke betaalde producten uit te brengen",
+      "Functies of functionaliteit te wijzigen of te schrappen"
+    ],
+    "support": "5.2 Technische ondersteuning",
+    "supportItems": [
+      "Voor ondersteuning kun je zelf onze documentatie en de informatie van de community raadplegen",
+      "Je kunt contact met ons opnemen via het contactformulier, maar we garanderen geen reactietermijn of oplossing",
+      "We kunnen naar eigen inzicht aanvullende ondersteuningsmogelijkheden aanbieden"
+    ],
+    "payments": "6. Terugbetalingen en betalingen",
+    "refunds": "6.1 Terugbetalingsbeleid",
+    "refundItems": [
+      "Terugbetalingen verlopen uitsluitend via de betreffende appstores",
+      "We volgen het standaardbeleid van de appstores voor terugbetalingen",
+      "Neem voor een verzoek om terugbetaling contact op met de betreffende appstore"
+    ],
+    "disclaimer": "7. Uitsluiting van garanties en aansprakelijkheid",
+    "warranty": "7.1 Uitsluiting van garanties",
+    "warrantyText": "DE APP WORDT GELEVERD IN DE HUIDIGE STAAT, ZONDER ENIGE UITDRUKKELIJKE OF STILZWIJGENDE GARANTIE. WE SLUITEN MET NAME ALLE STILZWIJGENDE GARANTIES UIT TEN AANZIEN VAN VERHANDELBAARHEID, GESCHIKTHEID VOOR EEN BEPAALD DOEL EN HET UITBLIJVEN VAN INBREUK OP RECHTEN VAN DERDEN.",
+    "liability": "7.2 Beperking van aansprakelijkheid",
+    "loss": "We zijn niet aansprakelijk voor gegevensverlies, schade of andere negatieve gevolgen van het gebruik van de app",
+    "responsibility": "Je bent als enige verantwoordelijk voor:",
+    "responsibilityItems": [
+      "Het maken van een back-up van je bestanden voordat je de app gebruikt",
+      "Het controleren van de resultaten van alle bestandsbewerkingen",
+      "Alle gevolgen van het gebruik van de app"
+    ],
+    "limit": "Onze totale aansprakelijkheid voor alle vorderingen die verband houden met de app is beperkt tot het bedrag dat je voor de app hebt betaald",
+    "law": "8. Toepasselijk recht",
+    "jurisdiction": "8.1 Bevoegde rechter",
+    "jurisdictionItems": [
+      "Op deze voorwaarden is Nederlands recht van toepassing",
+      "Uitsluitend de Nederlandse rechter is bevoegd om van geschillen kennis te nemen"
+    ],
+    "changes": "9. Wijzigingen van de voorwaarden",
+    "changesText": "We behouden ons het recht voor om deze voorwaarden op elk moment te wijzigen. We stellen gebruikers via de app of via updates in de appstore op de hoogte van alle wijzigingen.",
+    "contact": "10. Contactgegevens",
+    "contactText": "Heb je vragen over deze voorwaarden? Neem dan contact met ons op via het contactformulier op onze website.",
+    "acknowledgment": "Door Photo Organizer te gebruiken, bevestig je dat je deze gebruiksvoorwaarden hebt gelezen en begrepen en ermee akkoord gaat dat ze bindend voor je zijn."
+  },
+  "de": {
+    "title": "Nutzungsbedingungen",
+    "description": "Die Nutzungsbedingungen von Photo Organizer: Lizenzbedingungen, Hinweise zur Nutzung, Supportregelungen und rechtliche Informationen zur Desktop-App.",
+    "updated": "Zuletzt aktualisiert: April 2025",
+    "notice": "Diese Übersetzung dient der leichteren Verständlichkeit.",
+    "original": "Englisches Original lesen",
+    "agreement": "1. Zustimmung zu den Bedingungen",
+    "agreementText": "Durch das Herunterladen, Installieren oder Verwenden von Photo Organizer (der „App“) erkennen Sie diese Nutzungsbedingungen als verbindlich an. Wenn Sie mit einem Teil dieser Bedingungen nicht einverstanden sind, dürfen Sie die App nicht verwenden.",
+    "license": "2. Lizenz und Vertrieb",
+    "distribution": "2.1 Vertrieb",
+    "distributionText": "Die App wird ausschließlich über den Apple App Store und den Microsoft Store („App Stores“) vertrieben. Alle Downloads und Installationen müssen über diese offiziellen Kanäle erfolgen.",
+    "licenseTerms": "2.2 Lizenzbedingungen",
+    "licenseItems": [
+      "Sie erhalten eine Lizenz zur Nutzung der App gemäß diesen Bedingungen. Die App wird Ihnen nicht verkauft",
+      "Ihre Lizenz ist für den persönlichen Gebrauch bestimmt und berechtigt Sie, die App auf mehreren Geräten zu installieren und zu nutzen, die mit Ihrem App-Store-Konto verknüpft sind",
+      "Die Lizenz gilt unbefristet (einmaliger Kauf) für die aktuelle Version und alle Updates, die wir nach eigenem Ermessen bereitstellen",
+      "Sie dürfen Ihre Lizenz weder auf Dritte übertragen noch an Dritte weiterverkaufen"
+    ],
+    "privacy": "3. Datenschutz und Umgang mit Daten",
+    "collection": "3.1 Datenerhebung",
+    "collectionItems": [
+      "Die App arbeitet vollständig offline und erhebt weder Nutzungs- noch Analysedaten",
+      "Es werden keine personenbezogenen Daten an unsere Server oder an Dritte übermittelt",
+      "Alle Benutzervorgaben und Einstellungen werden lokal auf Ihrem Gerät gespeichert"
+    ],
+    "files": "3.2 Umgang mit Dateien",
+    "important": "WICHTIG:",
+    "fileItems": [
+      "Erstellen Sie immer eine Sicherungskopie Ihrer Dateien, bevor Sie die App verwenden",
+      "Wir empfehlen dringend, Ihre Originaldateien zu kopieren, anstatt sie zu verschieben",
+      "Die App verarbeitet Dateien lokal auf Ihrem Gerät. Wir haben keinen Zugriff auf Ihre Dateien"
+    ],
+    "usage": "4. Richtlinien zur Leistung und Nutzung",
+    "performance": "4.1 Empfehlungen zur Leistung",
+    "performanceItems": [
+      "Für eine optimale Leistung empfehlen wir, weniger als 5.000 Dateien auf einmal zu verarbeiten",
+      "Die Verarbeitung großer Dateimengen kann die Leistung der App erheblich beeinträchtigen",
+      "Die Systemleistung hängt von den technischen Daten Ihres Geräts und den verfügbaren Ressourcen ab"
+    ],
+    "restrictions": "4.2 Nutzungsbeschränkungen",
+    "restrictionItems": [
+      "Sie dürfen die App sowohl für private als auch für gewerbliche Zwecke verwenden",
+      "Sie dürfen die App nicht für rechtswidrige Aktivitäten verwenden",
+      "Sie müssen alle geltenden Gesetze und Vorschriften einhalten",
+      "Sie müssen die Nutzungsbedingungen des jeweiligen App Stores einhalten"
+    ],
+    "updates": "5. Updates und Support",
+    "maintenance": "5.1 Updates und Wartung",
+    "maintenanceItems": [
+      "Für einen Zeitraum von zwei Jahren ab Kauf kümmern wir uns um die Behebung kritischer Funktions- und Sicherheitsfehler in der jeweils neuesten Version",
+      "Updates auf neue Hauptversionen (mit neuen Funktionen) können enthalten sein, sind aber nicht garantiert"
+    ],
+    "reserved": "Wir behalten uns das Recht vor,",
+    "reservedItems": [
+      "die App jederzeit einzustellen",
+      "künftige Hauptversionen als separate kostenpflichtige Produkte zu veröffentlichen",
+      "beliebige Funktionen oder Funktionsmerkmale zu ändern oder einzustellen"
+    ],
+    "support": "5.2 Technischer Support",
+    "supportItems": [
+      "Unsere Dokumentation und die Ressourcen der Community stehen Ihnen zur Selbsthilfe zur Verfügung",
+      "Sie können uns über das Kontaktformular erreichen. Wir garantieren jedoch weder bestimmte Antwortzeiten noch eine Lösung",
+      "Weitere Supportmöglichkeiten können wir nach eigenem Ermessen anbieten"
+    ],
+    "payments": "6. Erstattungen und Zahlungen",
+    "refunds": "6.1 Erstattungsrichtlinien",
+    "refundItems": [
+      "Erstattungen werden ausschließlich über die jeweiligen App Stores abgewickelt",
+      "Wir halten uns an die üblichen Erstattungsrichtlinien der App Stores",
+      "Wenden Sie sich für Erstattungsanträge an den jeweiligen App Store"
+    ],
+    "disclaimer": "7. Gewährleistungsausschluss und Haftung",
+    "warranty": "7.1 Gewährleistungsausschluss",
+    "warrantyText": "DIE APP WIRD IM VORLIEGENDEN ZUSTAND OHNE JEGLICHE AUSDRÜCKLICHE ODER STILLSCHWEIGENDE GEWÄHRLEISTUNG BEREITGESTELLT. WIR SCHLIESSEN INSBESONDERE JEDE STILLSCHWEIGENDE GEWÄHRLEISTUNG FÜR DIE MARKTGÄNGIGKEIT, DIE EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND DIE NICHTVERLETZUNG VON RECHTEN DRITTER AUS.",
+    "liability": "7.2 Haftungsbeschränkung",
+    "loss": "Wir haften nicht für Datenverluste, Schäden oder sonstige negative Folgen, die sich aus der Nutzung der App ergeben",
+    "responsibility": "Sie allein sind verantwortlich für:",
+    "responsibilityItems": [
+      "Die Sicherung Ihrer Dateien vor der Nutzung der App",
+      "Die Überprüfung der Ergebnisse sämtlicher Dateioperationen",
+      "Alle Folgen der Nutzung der App"
+    ],
+    "limit": "Unsere Gesamthaftung für alle Ansprüche im Zusammenhang mit der App ist auf den Betrag beschränkt, den Sie für die App bezahlt haben",
+    "law": "8. Anwendbares Recht",
+    "jurisdiction": "8.1 Gerichtliche Zuständigkeit",
+    "jurisdictionItems": [
+      "Diese Bedingungen unterliegen niederländischem Recht",
+      "Für alle Streitigkeiten sind ausschließlich die Gerichte der Niederlande zuständig"
+    ],
+    "changes": "9. Änderungen der Bedingungen",
+    "changesText": "Wir behalten uns das Recht vor, diese Bedingungen jederzeit zu ändern. Wir teilen den Nutzern alle Änderungen in der App oder über Updates im App Store mit.",
+    "contact": "10. Kontakt",
+    "contactText": "Bei Fragen zu diesen Bedingungen kontaktieren Sie uns bitte über das Kontaktformular auf unserer Website.",
+    "acknowledgment": "Durch die Nutzung von Photo Organizer bestätigen Sie, dass Sie diese Nutzungsbedingungen gelesen und verstanden haben und sie als verbindlich anerkennen."
+  },
+  "fr": {
+    "title": "Conditions d’utilisation",
+    "description": "Conditions d’utilisation de Photo Organizer : licence, règles d’utilisation, modalités d’assistance et informations juridiques sur l’application de bureau.",
+    "updated": "Dernière mise à jour : avril 2025",
+    "notice": "Cette traduction est fournie pour faciliter la lecture.",
+    "original": "Consulter l’original en anglais",
+    "agreement": "1. Acceptation des conditions",
+    "agreementText": "En téléchargeant, en installant ou en utilisant Photo Organizer (l’« Application »), vous acceptez d’être lié par les présentes conditions d’utilisation. Si vous n’acceptez pas l’une de ces dispositions, vous n’êtes pas autorisé à utiliser l’Application.",
+    "license": "2. Licence et distribution",
+    "distribution": "2.1 Distribution",
+    "distributionText": "L’Application est distribuée exclusivement sur l’App Store d’Apple et le Microsoft Store (les « boutiques d’applications »). Tous les téléchargements et toutes les installations doivent passer par ces canaux officiels.",
+    "licenseTerms": "2.2 Conditions de licence",
+    "licenseItems": [
+      "L’Application ne vous est pas vendue. Une licence vous est accordée pour l’utiliser conformément aux présentes conditions",
+      "Votre licence est destinée à un usage personnel et vous donne le droit d’installer et d’utiliser l’Application sur plusieurs appareils associés à votre compte auprès de la boutique d’applications",
+      "La licence est perpétuelle (achat unique) pour la version actuelle et toutes les mises à jour que nous choisissons de fournir",
+      "Vous ne pouvez ni céder ni revendre votre licence à un tiers"
+    ],
+    "privacy": "3. Confidentialité et traitement des données",
+    "collection": "3.1 Collecte des données",
+    "collectionItems": [
+      "L’Application fonctionne entièrement hors ligne et ne collecte aucune donnée d’utilisation ou d’analyse",
+      "Aucune information personnelle n’est transmise à nos serveurs ni à des tiers",
+      "Toutes vos préférences et tous vos paramètres sont enregistrés localement sur votre appareil"
+    ],
+    "files": "3.2 Gestion des fichiers",
+    "important": "IMPORTANT :",
+    "fileItems": [
+      "Sauvegardez toujours vos fichiers avant d’utiliser l’Application",
+      "Nous vous recommandons vivement de copier vos fichiers originaux plutôt que de les déplacer",
+      "L’Application traite les fichiers localement sur votre appareil. Nous n’avons pas accès à vos fichiers"
+    ],
+    "usage": "4. Consignes relatives aux performances et à l’utilisation",
+    "performance": "4.1 Recommandations pour les performances",
+    "performanceItems": [
+      "Pour des performances optimales, nous recommandons de traiter moins de 5 000 fichiers à la fois",
+      "Le traitement d’un grand nombre de fichiers peut avoir une incidence importante sur les performances de l’Application",
+      "Les performances du système dépendent des caractéristiques de votre appareil et des ressources disponibles"
+    ],
+    "restrictions": "4.2 Restrictions d’utilisation",
+    "restrictionItems": [
+      "Vous pouvez utiliser l’Application à des fins personnelles ou commerciales",
+      "Vous ne pouvez pas utiliser l’Application pour des activités illégales",
+      "Vous devez respecter l’ensemble des lois et règlements applicables",
+      "Vous devez respecter les conditions d’utilisation de la boutique d’applications concernée"
+    ],
+    "updates": "5. Mises à jour et assistance",
+    "maintenance": "5.1 Mises à jour et maintenance",
+    "maintenanceItems": [
+      "Pendant les deux années suivant l’achat, nous prendrons en charge les problèmes critiques de fonctionnement et de sécurité de la dernière version publiée",
+      "Les mises à jour vers des versions majeures (nouvelles fonctionnalités) peuvent être incluses, sans garantie"
+    ],
+    "reserved": "Nous nous réservons le droit de :",
+    "reservedItems": [
+      "Cesser de proposer l’Application à tout moment",
+      "Publier les futures versions majeures sous forme de produits payants distincts",
+      "Modifier ou supprimer toute fonction ou fonctionnalité"
+    ],
+    "support": "5.2 Assistance technique",
+    "supportItems": [
+      "L’assistance est accessible en libre-service grâce à notre documentation et aux ressources de la communauté",
+      "Vous pouvez nous contacter via notre formulaire de contact, mais nous ne garantissons ni délai de réponse ni résolution du problème",
+      "Nous pouvons proposer d’autres options d’assistance à notre discrétion"
+    ],
+    "payments": "6. Remboursements et paiements",
+    "refunds": "6.1 Politique de remboursement",
+    "refundItems": [
+      "Les remboursements sont gérés exclusivement par les boutiques d’applications concernées",
+      "Nous respectons les politiques de remboursement habituelles des boutiques d’applications",
+      "Pour toute demande de remboursement, adressez-vous à la boutique d’applications concernée"
+    ],
+    "disclaimer": "7. Exclusion de garantie et responsabilité",
+    "warranty": "7.1 Exclusion de garantie",
+    "warrantyText": "L’APPLICATION EST FOURNIE « EN L’ÉTAT », SANS GARANTIE D’AUCUNE SORTE, EXPRESSE OU IMPLICITE. NOUS EXCLUONS NOTAMMENT TOUTE GARANTIE IMPLICITE DE QUALITÉ MARCHANDE, D’ADÉQUATION À UN USAGE PARTICULIER ET D’ABSENCE D’ATTEINTE AUX DROITS DE TIERS.",
+    "liability": "7.2 Limitation de responsabilité",
+    "loss": "Nous ne sommes responsables d’aucune perte de données, d’aucun dommage ni d’aucune autre conséquence négative résultant de l’utilisation de l’Application",
+    "responsibility": "Vous êtes seul responsable :",
+    "responsibilityItems": [
+      "De la sauvegarde de vos fichiers avant d’utiliser l’Application",
+      "De la vérification des résultats de toute opération sur les fichiers",
+      "De toutes les conséquences de l’utilisation de l’Application"
+    ],
+    "limit": "Notre responsabilité totale pour l’ensemble des réclamations liées à l’Application ne saurait dépasser le montant que vous avez payé pour l’Application",
+    "law": "8. Droit applicable",
+    "jurisdiction": "8.1 Compétence juridictionnelle",
+    "jurisdictionItems": [
+      "Les présentes conditions sont régies par le droit néerlandais",
+      "Tout litige relève de la compétence exclusive des tribunaux des Pays-Bas"
+    ],
+    "changes": "9. Modification des conditions",
+    "changesText": "Nous nous réservons le droit de modifier les présentes conditions à tout moment. Nous informerons les utilisateurs de toute modification par l’intermédiaire de l’Application ou des mises à jour publiées dans la boutique d’applications.",
+    "contact": "10. Coordonnées",
+    "contactText": "Pour toute question sur les présentes conditions, veuillez nous contacter via le formulaire de contact de notre site web.",
+    "acknowledgment": "En utilisant Photo Organizer, vous reconnaissez avoir lu et compris les présentes conditions d’utilisation et acceptez d’être lié par celles-ci."
+  },
+  "es": {
+    "title": "Condiciones de uso",
+    "description": "Condiciones de uso de Photo Organizer: licencia, pautas de uso, política de soporte e información legal sobre la aplicación de escritorio.",
+    "updated": "Última actualización: abril de 2025",
+    "notice": "Esta traducción se ofrece para facilitar la lectura.",
+    "original": "Consultar el original en inglés",
+    "agreement": "1. Aceptación de las condiciones",
+    "agreementText": "Al descargar, instalar o utilizar Photo Organizer (la «Aplicación»), aceptas quedar sujeto a estas Condiciones de uso. Si no estás de acuerdo con alguna de estas condiciones, no tienes permiso para utilizar la Aplicación.",
+    "license": "2. Licencia y distribución",
+    "distribution": "2.1 Distribución",
+    "distributionText": "La Aplicación se distribuye exclusivamente a través del App Store de Apple y de Microsoft Store (las «tiendas de aplicaciones»). Todas las descargas e instalaciones deben realizarse a través de estos canales oficiales.",
+    "licenseTerms": "2.2 Condiciones de la licencia",
+    "licenseItems": [
+      "La Aplicación no se te vende, sino que se te concede una licencia para utilizarla conforme a estas condiciones",
+      "Tu licencia es para uso personal y te da derecho a instalar y utilizar la Aplicación en varios dispositivos vinculados a tu cuenta de la tienda de aplicaciones",
+      "La licencia es perpetua (compra única) para la versión actual y todas las actualizaciones que decidamos ofrecer",
+      "No puedes transferir ni revender tu licencia a terceros"
+    ],
+    "privacy": "3. Privacidad y tratamiento de datos",
+    "collection": "3.1 Recopilación de datos",
+    "collectionItems": [
+      "La Aplicación funciona totalmente sin conexión y no recopila datos de uso ni de análisis",
+      "No se transmite información personal a nuestros servidores ni a terceros",
+      "Todas tus preferencias y ajustes se guardan localmente en tu dispositivo"
+    ],
+    "files": "3.2 Gestión de archivos",
+    "important": "IMPORTANTE:",
+    "fileItems": [
+      "Haz siempre una copia de seguridad de tus archivos antes de utilizar la Aplicación",
+      "Te recomendamos encarecidamente que hagas copias de tus archivos originales en lugar de moverlos",
+      "La Aplicación procesa los archivos localmente en tu dispositivo. No tenemos acceso a tus archivos"
+    ],
+    "usage": "4. Pautas de rendimiento y uso",
+    "performance": "4.1 Recomendaciones de rendimiento",
+    "performanceItems": [
+      "Para obtener un rendimiento óptimo, recomendamos procesar menos de 5000 archivos a la vez",
+      "Procesar grandes cantidades de archivos puede afectar considerablemente al rendimiento de la Aplicación",
+      "El rendimiento del sistema depende de las especificaciones de tu dispositivo y de los recursos disponibles"
+    ],
+    "restrictions": "4.2 Restricciones de uso",
+    "restrictionItems": [
+      "Puedes utilizar la Aplicación tanto con fines personales como comerciales",
+      "No puedes utilizar la Aplicación para actividades ilegales",
+      "Debes cumplir todas las leyes y normativas aplicables",
+      "Debes cumplir las condiciones de uso de la tienda de aplicaciones correspondiente"
+    ],
+    "updates": "5. Actualizaciones y soporte",
+    "maintenance": "5.1 Actualizaciones y mantenimiento",
+    "maintenanceItems": [
+      "Durante dos años a partir de la compra, atenderemos los errores críticos de funcionamiento y seguridad de la última versión publicada",
+      "Las actualizaciones a versiones principales (con nuevas funciones) pueden estar incluidas, pero no se garantizan"
+    ],
+    "reserved": "Nos reservamos el derecho a:",
+    "reservedItems": [
+      "Dejar de ofrecer la Aplicación en cualquier momento",
+      "Publicar futuras versiones principales como productos de pago independientes",
+      "Modificar o retirar cualquier función o funcionalidad"
+    ],
+    "support": "5.2 Soporte técnico",
+    "supportItems": [
+      "El soporte se ofrece en modalidad de autoservicio a través de nuestra documentación y los recursos de la comunidad",
+      "Puedes escribirnos a través de nuestro formulario de contacto, pero no garantizamos plazos de respuesta ni la resolución de los problemas",
+      "Podemos ofrecer opciones de soporte adicionales a nuestra discreción"
+    ],
+    "payments": "6. Reembolsos y pagos",
+    "refunds": "6.1 Política de reembolsos",
+    "refundItems": [
+      "Los reembolsos se tramitan exclusivamente a través de las tiendas de aplicaciones correspondientes",
+      "Respetamos las políticas de reembolso habituales de las tiendas de aplicaciones",
+      "Para solicitar un reembolso, ponte en contacto con la tienda de aplicaciones correspondiente"
+    ],
+    "disclaimer": "7. Exclusión de garantías y responsabilidad",
+    "warranty": "7.1 Exclusión de garantías",
+    "warrantyText": "LA APLICACIÓN SE PROPORCIONA «TAL CUAL», SIN GARANTÍAS DE NINGÚN TIPO, EXPRESAS NI IMPLÍCITAS. EN PARTICULAR, EXCLUIMOS CUALQUIER GARANTÍA IMPLÍCITA DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN DETERMINADO Y NO INFRACCIÓN DE DERECHOS DE TERCEROS.",
+    "liability": "7.2 Limitación de responsabilidad",
+    "loss": "No nos responsabilizamos de ninguna pérdida de datos, daño u otra consecuencia negativa derivada del uso de la Aplicación",
+    "responsibility": "Tú eres la única persona responsable de:",
+    "responsibilityItems": [
+      "Hacer una copia de seguridad de tus archivos antes de utilizar la Aplicación",
+      "Verificar los resultados de cualquier operación realizada con los archivos",
+      "Todas las consecuencias del uso de la Aplicación"
+    ],
+    "limit": "Nuestra responsabilidad total por todas las reclamaciones relacionadas con la Aplicación no superará el importe que hayas pagado por ella",
+    "law": "8. Legislación aplicable",
+    "jurisdiction": "8.1 Jurisdicción",
+    "jurisdictionItems": [
+      "Estas condiciones se rigen por la legislación de los Países Bajos",
+      "Cualquier litigio se someterá a la jurisdicción exclusiva de los tribunales de los Países Bajos"
+    ],
+    "changes": "9. Cambios en las condiciones",
+    "changesText": "Nos reservamos el derecho a modificar estas condiciones en cualquier momento. Notificaremos a los usuarios cualquier cambio a través de la Aplicación o de las actualizaciones en la tienda de aplicaciones.",
+    "contact": "10. Información de contacto",
+    "contactText": "Si tienes alguna pregunta sobre estas condiciones, ponte en contacto con nosotros a través del formulario de contacto de nuestro sitio web.",
+    "acknowledgment": "Al utilizar Photo Organizer, reconoces que has leído y comprendido estas Condiciones de uso y aceptas quedar sujeto a ellas."
+  },
+  "it": {
+    "title": "Condizioni d’uso",
+    "description": "Condizioni d’uso di Photo Organizer: licenza, indicazioni per l’uso, modalità di assistenza e informazioni legali sull’applicazione desktop.",
+    "updated": "Ultimo aggiornamento: aprile 2025",
+    "notice": "Questa traduzione è fornita per facilitare la lettura.",
+    "original": "Leggi l’originale in inglese",
+    "agreement": "1. Accettazione delle condizioni",
+    "agreementText": "Scaricando, installando o utilizzando Photo Organizer (l’«App»), accetti di essere vincolato dalle presenti Condizioni d’uso. Se non accetti anche solo una parte di queste condizioni, non hai il permesso di utilizzare l’App.",
+    "license": "2. Licenza e distribuzione",
+    "distribution": "2.1 Distribuzione",
+    "distributionText": "L’App è distribuita esclusivamente tramite l’App Store di Apple e il Microsoft Store (gli «Store»). Tutti i download e tutte le installazioni devono avvenire tramite questi canali ufficiali.",
+    "licenseTerms": "2.2 Condizioni di licenza",
+    "licenseItems": [
+      "L’App non ti viene venduta, ma concessa in licenza per l’utilizzo alle presenti condizioni",
+      "La licenza è per uso personale e ti dà il diritto di installare e utilizzare l’App su più dispositivi associati al tuo account dello Store",
+      "La licenza è perpetua (acquisto una tantum) per la versione attuale e per tutti gli aggiornamenti che decideremo di fornire",
+      "Non puoi trasferire né rivendere la tua licenza a terzi"
+    ],
+    "privacy": "3. Privacy e trattamento dei dati",
+    "collection": "3.1 Raccolta dei dati",
+    "collectionItems": [
+      "L’App funziona interamente offline e non raccoglie dati di utilizzo né dati di analisi",
+      "Nessuna informazione personale viene trasmessa ai nostri server o a terzi",
+      "Tutte le tue preferenze e impostazioni sono salvate localmente sul tuo dispositivo"
+    ],
+    "files": "3.2 Gestione dei file",
+    "important": "IMPORTANTE:",
+    "fileItems": [
+      "Esegui sempre il backup dei file prima di utilizzare l’App",
+      "Ti consigliamo vivamente di creare copie dei file originali anziché spostarli",
+      "L’App elabora i file localmente sul tuo dispositivo. Non abbiamo accesso ai tuoi file"
+    ],
+    "usage": "4. Indicazioni sulle prestazioni e sull’uso",
+    "performance": "4.1 Consigli per le prestazioni",
+    "performanceItems": [
+      "Per prestazioni ottimali, consigliamo di elaborare meno di 5.000 file alla volta",
+      "L’elaborazione di un gran numero di file può incidere notevolmente sulle prestazioni dell’App",
+      "Le prestazioni del sistema dipendono dalle specifiche del tuo dispositivo e dalle risorse disponibili"
+    ],
+    "restrictions": "4.2 Restrizioni d’uso",
+    "restrictionItems": [
+      "Puoi utilizzare l’App sia per scopi personali sia per scopi commerciali",
+      "Non puoi utilizzare l’App per attività illegali",
+      "Devi rispettare tutte le leggi e le normative applicabili",
+      "Devi rispettare le condizioni d’uso dello Store di riferimento"
+    ],
+    "updates": "5. Aggiornamenti e assistenza",
+    "maintenance": "5.1 Aggiornamenti e manutenzione",
+    "maintenanceItems": [
+      "Per due anni dalla data di acquisto ci occuperemo dei problemi critici di funzionamento e sicurezza dell’ultima versione rilasciata",
+      "Gli aggiornamenti alle versioni principali (con nuove funzionalità) possono essere inclusi, ma non sono garantiti"
+    ],
+    "reserved": "Ci riserviamo il diritto di:",
+    "reservedItems": [
+      "Ritirare l’App in qualsiasi momento",
+      "Pubblicare le future versioni principali come prodotti a pagamento separati",
+      "Modificare o eliminare qualsiasi funzione o funzionalità"
+    ],
+    "support": "5.2 Assistenza tecnica",
+    "supportItems": [
+      "L’assistenza è disponibile in modalità self-service tramite la nostra documentazione e le risorse della community",
+      "Puoi contattarci tramite il modulo di contatto, ma non garantiamo né i tempi di risposta né la risoluzione dei problemi",
+      "Possiamo offrire ulteriori opzioni di assistenza a nostra discrezione"
+    ],
+    "payments": "6. Rimborsi e pagamenti",
+    "refunds": "6.1 Politica di rimborso",
+    "refundItems": [
+      "I rimborsi sono gestiti esclusivamente tramite i rispettivi Store",
+      "Rispettiamo le politiche di rimborso standard degli Store",
+      "Per richiedere un rimborso, contatta lo Store di riferimento"
+    ],
+    "disclaimer": "7. Esclusione di garanzie e responsabilità",
+    "warranty": "7.1 Esclusione di garanzie",
+    "warrantyText": "L’APP È FORNITA «COSÌ COM’È», SENZA GARANZIE DI ALCUN TIPO, ESPLICITE O IMPLICITE. IN PARTICOLARE, ESCLUDIAMO QUALSIASI GARANZIA IMPLICITA DI COMMERCIABILITÀ, IDONEITÀ A UNO SCOPO SPECIFICO E NON VIOLAZIONE DEI DIRITTI DI TERZI.",
+    "liability": "7.2 Limitazione di responsabilità",
+    "loss": "Non siamo responsabili di eventuali perdite di dati, danni o altre conseguenze negative derivanti dall’uso dell’App",
+    "responsibility": "Sei l’unico responsabile:",
+    "responsibilityItems": [
+      "Del backup dei tuoi file prima di utilizzare l’App",
+      "Della verifica dei risultati di ogni operazione sui file",
+      "Di tutte le conseguenze dell’uso dell’App"
+    ],
+    "limit": "La nostra responsabilità complessiva per qualsiasi pretesa relativa all’App non potrà superare l’importo che hai pagato per l’App",
+    "law": "8. Legge applicabile",
+    "jurisdiction": "8.1 Giurisdizione",
+    "jurisdictionItems": [
+      "Le presenti condizioni sono disciplinate dalla legge dei Paesi Bassi",
+      "Qualsiasi controversia è soggetta alla giurisdizione esclusiva dei tribunali dei Paesi Bassi"
+    ],
+    "changes": "9. Modifiche alle condizioni",
+    "changesText": "Ci riserviamo il diritto di modificare le presenti condizioni in qualsiasi momento. Informeremo gli utenti di ogni modifica tramite l’App o gli aggiornamenti nello Store.",
+    "contact": "10. Contatti",
+    "contactText": "Per qualsiasi domanda sulle presenti condizioni, contattaci tramite il modulo di contatto del nostro sito web.",
+    "acknowledgment": "Utilizzando Photo Organizer, confermi di aver letto e compreso le presenti Condizioni d’uso e accetti di esserne vincolato."
+  }
+}
