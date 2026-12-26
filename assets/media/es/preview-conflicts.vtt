@@ -1,0 +1,21 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:05.500
+Detecta duplicados y conflictos de nombres antes de copiar.
+
+2
+00:00:05.500 --> 00:00:11.300
+La misma foto con nombres distintos.
+
+3
+00:00:11.300 --> 00:00:14.800
+Omite la foto que ya tienes.
+
+4
+00:00:14.800 --> 00:00:21.000
+Mismo nombre, fotos distintas. Compáralas primero.
+
+5
+00:00:21.000 --> 00:00:29.966
+Elige «Include» para conservar ambas. La copia se llamará Sunset (2).jpg.
